@@ -1,0 +1,92 @@
+/* Turkish. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Turkish. */
+
+/* The menu. */
+"Brightness" = "Parlaklık";
+"Enlarge Picture" = "Görüntüyü Büyüt";
+"Enabled" = "Dokunma Girişi";
+"Restore Cursor" = "İmleci Eski Yerine Döndür";
+"Hide Cursor While Touching" = "Dokunurken İmleci Gizle";
+"Settings" = "Ayarlar";
+"Diagnostics" = "Tanılar";
+"Quit TouchStrip" = "TouchStrip’ten Çık";
+
+/* Under Settings. */
+"Test Screen" = "Test Ekranı";
+"Calibrate…" = "Kalibre Et…";
+"Reset Calibration" = "Kalibrasyonu Sıfırla";
+"Use as Display with Lid Closed" = "Kapak Kapalıyken Ekran Olarak Kullan";
+"Launch at Login" = "Oturum Açıldığında Aç";
+"Launch at Login could not be changed" = "“Oturum Açıldığında Aç” ayarı değiştirilemedi";
+"Language" = "Dil";
+"System Language" = "Sistem Dili";
+"Update Automatically" = "Otomatik Güncelle";
+"Check for Updates…" = "Güncellemeleri Denetle…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ kullanılabilir";
+"You have version %@. Installing the update restarts TouchStrip." = "%@ sürümünü kullanıyorsunuz. Güncellemeyi yüklemek TouchStrip’i yeniden başlatır.";
+"Install" = "Yükle";
+"Later" = "Daha Sonra";
+"OK" = "Tamam";
+"TouchStrip is up to date" = "TouchStrip güncel";
+"Version %@ is the latest." = "En son sürüm: %@.";
+"Could not check for updates" = "Güncellemeler denetlenemedi";
+"No release has been published yet." = "Henüz hiçbir sürüm yayımlanmadı.";
+"GitHub answered with status %ld." = "GitHub %ld durum koduyla yanıt verdi.";
+"The answer from GitHub could not be read." = "GitHub’dan gelen yanıt okunamadı.";
+"The update could not be installed" = "Güncelleme yüklenemedi";
+"The installer is missing from the app." = "Uygulamada yükleyici eksik.";
+"The installer ended with status %ld." = "Yükleyici %ld durum koduyla sona erdi.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "TouchStrip’in bu kopyası bulunduğu yerde (%@) yenisiyle değiştirilemiyor. TouchStrip’i yükleyiciyle yeniden yükleyin.";
+"The full log is in %@." = "Günlüğün tamamı burada: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Denetleyici: %@";
+"connected" = "bağlı";
+"not found" = "bulunamadı";
+"released (disabled)" = "serbest bırakıldı (dokunma girişi kapalı)";
+"released (needs Accessibility)" = "serbest bırakıldı (Erişilebilirlik izni gerekli)";
+"needs Input Monitoring" = "Giriş İzleme izni gerekli";
+"cannot open (0x%08X)" = "açılamıyor (0x%08X)";
+"Display: %ld x %ld" = "Ekran: %ld x %ld";
+"Display: not found" = "Ekran: bulunamadı";
+"Accessibility" = "Erişilebilirlik";
+"Input Monitoring" = "Giriş İzleme";
+"%@: granted" = "%@: izin verildi";
+"%@: missing" = "%@: izin yok";
+"%@: missing, open System Settings…" = "%@: izin yok, Sistem Ayarları’nı aç…";
+"Granted it? Restart TouchStrip" = "İzin verdiniz mi? TouchStrip’i Yeniden Başlat";
+"Granted it? Quit TouchStrip and start it again" = "İzin verdiniz mi? TouchStrip’ten çıkıp yeniden açın";
+"TouchStrip could not restart itself." = "TouchStrip kendini yeniden başlatamadı.";
+"Version: %@" = "Sürüm: %@";
+
+/* The test screen. */
+"Tap" = "Dokunun";
+"Double tap" = "Çift dokunun";
+"Hold, then lift" = "Basılı tutup bırakın";
+"Swipe" = "Kaydırın";
+"Hold, then drag" = "Basılı tutup sürükleyin";
+"Try each gesture" = "Her hareketi deneyin";
+"All of them work" = "Hepsi çalışıyor";
+"Marks show where each click arrives." = "İşaretler her tıklamanın nereye ulaştığını gösterir.";
+"Close" = "Kapat";
+"Click" = "Tıklama";
+"Double click" = "Çift tıklama";
+"Right click" = "Sağ tıklama";
+"Drag" = "Sürükleme";
+"Scroll" = "Kaydırma";
+"Scrolled  x %ld  y %ld" = "Kaydırılan  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ konumu: %ld, %ld";
+", off target by %+.0f, %+.0f" = ", hedeften sapma: %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Artı işaretinin ortasına dokunun. Vazgeçmek için Esc tuşuna basın.";
+"That tap was too far from the cross. Try again." = "Dokunuş artı işaretinden çok uzaktı. Yeniden deneyin.";
+"Target %ld of %ld" = "Hedef %ld / %ld";
+"Calibration saved." = "Kalibrasyon kaydedildi.";
+"The taps did not agree well enough. Start again with the first cross." = "Dokunuşlar birbiriyle yeterince tutarlı değildi. İlk artı işaretinden yeniden başlayın.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip kendini test ediyor, lütfen fareye dokunmayın";

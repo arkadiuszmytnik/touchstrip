@@ -1,0 +1,92 @@
+/* Dutch. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Dutch. */
+
+/* The menu. */
+"Brightness" = "Helderheid";
+"Enlarge Picture" = "Vergroot weergave";
+"Enabled" = "Aanraakinvoer";
+"Restore Cursor" = "Zet aanwijzer terug";
+"Hide Cursor While Touching" = "Verberg aanwijzer bij aanraken";
+"Settings" = "Instellingen";
+"Diagnostics" = "Diagnose";
+"Quit TouchStrip" = "Stop TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Testscherm";
+"Calibrate…" = "Kalibreer…";
+"Reset Calibration" = "Wis kalibratie";
+"Use as Display with Lid Closed" = "Gebruik als beeldscherm bij gesloten klep";
+"Launch at Login" = "Open bij inloggen";
+"Launch at Login could not be changed" = "'Open bij inloggen' kon niet worden gewijzigd";
+"Language" = "Taal";
+"System Language" = "Systeemtaal";
+"Update Automatically" = "Werk automatisch bij";
+"Check for Updates…" = "Zoek naar updates…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ is beschikbaar";
+"You have version %@. Installing the update restarts TouchStrip." = "Je hebt versie %@. Als je de update installeert, wordt TouchStrip herstart.";
+"Install" = "Installeer";
+"Later" = "Later";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip is up-to-date";
+"Version %@ is the latest." = "Versie %@ is de nieuwste.";
+"Could not check for updates" = "Zoeken naar updates mislukt";
+"No release has been published yet." = "Er is nog geen versie uitgebracht.";
+"GitHub answered with status %ld." = "GitHub antwoordde met status %ld.";
+"The answer from GitHub could not be read." = "Het antwoord van GitHub kon niet worden gelezen.";
+"The update could not be installed" = "De update kon niet worden geïnstalleerd";
+"The installer is missing from the app." = "Het installatieprogramma ontbreekt in de app.";
+"The installer ended with status %ld." = "Het installatieprogramma stopte met status %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Deze kopie van TouchStrip kan niet worden vervangen op de huidige locatie (%@). Installeer TouchStrip opnieuw met het installatieprogramma.";
+"The full log is in %@." = "Het volledige logbestand staat in %@.";
+
+/* The state of things. */
+"Controller: %@" = "Controller: %@";
+"connected" = "verbonden";
+"not found" = "niet gevonden";
+"released (disabled)" = "vrijgegeven (aanraakinvoer uit)";
+"released (needs Accessibility)" = "vrijgegeven ('Toegankelijkheid' vereist)";
+"needs Input Monitoring" = "'Invoer vastleggen' vereist";
+"cannot open (0x%08X)" = "kan niet worden geopend (0x%08X)";
+"Display: %ld x %ld" = "Beeldscherm: %ld x %ld";
+"Display: not found" = "Beeldscherm: niet gevonden";
+"Accessibility" = "Toegankelijkheid";
+"Input Monitoring" = "Invoer vastleggen";
+"%@: granted" = "%@: toegestaan";
+"%@: missing" = "%@: niet toegestaan";
+"%@: missing, open System Settings…" = "%@: niet toegestaan, open Systeeminstellingen…";
+"Granted it? Restart TouchStrip" = "Toegestaan? Herstart TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Toegestaan? Stop TouchStrip en open opnieuw";
+"TouchStrip could not restart itself." = "TouchStrip kon zichzelf niet herstarten.";
+"Version: %@" = "Versie: %@";
+
+/* The test screen. */
+"Tap" = "Tik";
+"Double tap" = "Tik dubbel";
+"Hold, then lift" = "Houd ingedrukt en laat los";
+"Swipe" = "Veeg";
+"Hold, then drag" = "Houd ingedrukt en sleep";
+"Try each gesture" = "Probeer elk gebaar";
+"All of them work" = "Alle gebaren werken";
+"Marks show where each click arrives." = "Markeringen tonen waar elke klik terechtkomt.";
+"Close" = "Sluit";
+"Click" = "Klik";
+"Double click" = "Dubbelklik";
+"Right click" = "Rechtsklik";
+"Drag" = "Slepen";
+"Scroll" = "Scrollen";
+"Scrolled  x %ld  y %ld" = "Gescrold  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ bij %ld, %ld";
+", off target by %+.0f, %+.0f" = ", naast het doel: %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Tik op het midden van het kruisje. Druk op Escape om te annuleren.";
+"That tap was too far from the cross. Try again." = "Die tik was te ver van het kruisje. Probeer het opnieuw.";
+"Target %ld of %ld" = "Doel %ld van %ld";
+"Calibration saved." = "Kalibratie bewaard.";
+"The taps did not agree well enough. Start again with the first cross." = "De tikken verschilden te veel van elkaar. Begin opnieuw bij het eerste kruisje.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip-zelftest, raak de muis niet aan";

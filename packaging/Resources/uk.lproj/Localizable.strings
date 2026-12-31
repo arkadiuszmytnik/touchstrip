@@ -1,0 +1,92 @@
+/* Ukrainian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Ukrainian. */
+
+/* The menu. */
+"Brightness" = "Яскравість";
+"Enlarge Picture" = "Збільшувати зображення";
+"Enabled" = "Сенсорне введення";
+"Restore Cursor" = "Повертати вказівник на місце";
+"Hide Cursor While Touching" = "Ховати вказівник під час дотику";
+"Settings" = "Параметри";
+"Diagnostics" = "Діагностика";
+"Quit TouchStrip" = "Завершити TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Тестовий екран";
+"Calibrate…" = "Калібрувати…";
+"Reset Calibration" = "Скинути калібрування";
+"Use as Display with Lid Closed" = "Використовувати як дисплей із закритою кришкою";
+"Launch at Login" = "Відкривати під час входу в систему";
+"Launch at Login could not be changed" = "Не вдалося змінити параметр «Відкривати під час входу в систему»";
+"Language" = "Мова";
+"System Language" = "Мова системи";
+"Update Automatically" = "Оновлювати автоматично";
+"Check for Updates…" = "Перевірити наявність оновлень…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Доступний TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "У вас версія %@. Після інсталяції оновлення TouchStrip перезапуститься.";
+"Install" = "Інсталювати";
+"Later" = "Пізніше";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip не потребує оновлення";
+"Version %@ is the latest." = "Версія %@ є найновішою.";
+"Could not check for updates" = "Не вдалося перевірити наявність оновлень";
+"No release has been published yet." = "Ще не опубліковано жодного випуску.";
+"GitHub answered with status %ld." = "GitHub відповів із кодом %ld.";
+"The answer from GitHub could not be read." = "Не вдалося прочитати відповідь GitHub.";
+"The update could not be installed" = "Не вдалося інсталювати оновлення";
+"The installer is missing from the app." = "У програмі бракує інсталятора.";
+"The installer ended with status %ld." = "Інсталятор завершив роботу з кодом %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Цю копію TouchStrip не можна замінити там, де вона розташована (%@). Інсталюйте TouchStrip знову за допомогою інсталятора.";
+"The full log is in %@." = "Повний журнал: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Контролер: %@";
+"connected" = "підʼєднано";
+"not found" = "не знайдено";
+"released (disabled)" = "звільнено (сенсорне введення вимкнено)";
+"released (needs Accessibility)" = "звільнено (потрібен дозвіл «Доступність»)";
+"needs Input Monitoring" = "потрібен дозвіл «Контроль вводу»";
+"cannot open (0x%08X)" = "не вдається відкрити (0x%08X)";
+"Display: %ld x %ld" = "Дисплей: %ld x %ld";
+"Display: not found" = "Дисплей: не знайдено";
+"Accessibility" = "Доступність";
+"Input Monitoring" = "Контроль вводу";
+"%@: granted" = "%@: дозволено";
+"%@: missing" = "%@: немає дозволу";
+"%@: missing, open System Settings…" = "%@: немає дозволу, відкрити Системні параметри…";
+"Granted it? Restart TouchStrip" = "Дозвіл надано? Перезапустити TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Дозвіл надано? Завершіть TouchStrip і запустіть знову";
+"TouchStrip could not restart itself." = "Програмі TouchStrip не вдалося перезапуститися.";
+"Version: %@" = "Версія: %@";
+
+/* The test screen. */
+"Tap" = "Торкніть";
+"Double tap" = "Торкніть двічі";
+"Hold, then lift" = "Утримуйте, потім відпустіть";
+"Swipe" = "Проведіть пальцем";
+"Hold, then drag" = "Утримуйте, потім перетягніть";
+"Try each gesture" = "Спробуйте кожен жест";
+"All of them work" = "Усі жести працюють";
+"Marks show where each click arrives." = "Позначки показують, куди потрапляє кожне клацання.";
+"Close" = "Закрити";
+"Click" = "Клацання";
+"Double click" = "Подвійне клацання";
+"Right click" = "Клацання правою кнопкою";
+"Drag" = "Перетягування";
+"Scroll" = "Прокручування";
+"Scrolled  x %ld  y %ld" = "Прокручено  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ в точці %ld, %ld";
+", off target by %+.0f, %+.0f" = ", повз ціль на %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Торкніть центр хрестика. Щоб скасувати, натисніть Esc.";
+"That tap was too far from the cross. Try again." = "Дотик був задалеко від хрестика. Спробуйте ще раз.";
+"Target %ld of %ld" = "Ціль %ld з %ld";
+"Calibration saved." = "Калібрування збережено.";
+"The taps did not agree well enough. Start again with the first cross." = "Дотики надто різняться. Почніть знову з першого хрестика.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Самоперевірка TouchStrip, не чіпайте мишу";

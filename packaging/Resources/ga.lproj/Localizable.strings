@@ -1,0 +1,92 @@
+/* Irish. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. macOS has no Irish, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Gile";
+"Enlarge Picture" = "Méadaigh an pictiúr";
+"Enabled" = "Ionchur tadhaill";
+"Restore Cursor" = "Cuir an cúrsóir ar ais";
+"Hide Cursor While Touching" = "Folaigh an cúrsóir le linn tadhaill";
+"Settings" = "Socruithe";
+"Diagnostics" = "Diagnóisic";
+"Quit TouchStrip" = "Scoir de TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Scáileán tástála";
+"Calibrate…" = "Calabraigh…";
+"Reset Calibration" = "Athshocraigh an calabrú";
+"Use as Display with Lid Closed" = "Úsáid mar scáileán agus an clúdach dúnta";
+"Launch at Login" = "Oscail ar logáil isteach";
+"Launch at Login could not be changed" = "Níorbh fhéidir “Oscail ar logáil isteach” a athrú";
+"Language" = "Teanga";
+"System Language" = "Teanga an chórais";
+"Update Automatically" = "Nuashonraigh go huathoibríoch";
+"Check for Updates…" = "Lorg nuashonruithe…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Tá TouchStrip %@ ar fáil";
+"You have version %@. Installing the update restarts TouchStrip." = "Tá leagan %@ agat. Atosófar TouchStrip nuair a shuiteálfar an nuashonrú.";
+"Install" = "Suiteáil";
+"Later" = "Níos déanaí";
+"OK" = "OK";
+"TouchStrip is up to date" = "Tá TouchStrip cothrom le dáta";
+"Version %@ is the latest." = "Is é leagan %@ an ceann is déanaí.";
+"Could not check for updates" = "Níorbh fhéidir nuashonruithe a lorg";
+"No release has been published yet." = "Níor foilsíodh aon eisiúint fós.";
+"GitHub answered with status %ld." = "D’fhreagair GitHub le stádas %ld.";
+"The answer from GitHub could not be read." = "Níorbh fhéidir an freagra ó GitHub a léamh.";
+"The update could not be installed" = "Níorbh fhéidir an nuashonrú a shuiteáil";
+"The installer is missing from the app." = "Tá an suiteálaí ar iarraidh ón aip.";
+"The installer ended with status %ld." = "Chríochnaigh an suiteálaí le stádas %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Ní féidir an chóip seo de TouchStrip a ionadú san áit a bhfuil sí, san fhillteán %@. Suiteáil TouchStrip arís leis an suiteálaí.";
+"The full log is in %@." = "Tá an loga iomlán le fáil anseo: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Rialaitheoir: %@";
+"connected" = "ceangailte";
+"not found" = "gan aimsiú";
+"released (disabled)" = "scaoilte (ionchur tadhaill múchta)";
+"released (needs Accessibility)" = "scaoilte (“Accessibility” de dhíth)";
+"needs Input Monitoring" = "“Input Monitoring” de dhíth";
+"cannot open (0x%08X)" = "ní féidir é a oscailt (0x%08X)";
+"Display: %ld x %ld" = "Scáileán: %ld x %ld";
+"Display: not found" = "Scáileán: gan aimsiú";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: cead tugtha";
+"%@: missing" = "%@: gan chead";
+"%@: missing, open System Settings…" = "%@: gan chead, oscail “System Settings”…";
+"Granted it? Restart TouchStrip" = "Cead tugtha? Atosaigh TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Cead tugtha? Scoir de TouchStrip agus tosaigh arís é";
+"TouchStrip could not restart itself." = "Níorbh fhéidir le TouchStrip é féin a atosú.";
+"Version: %@" = "Leagan: %@";
+
+/* The test screen. */
+"Tap" = "Tapáil";
+"Double tap" = "Tapáil faoi dhó";
+"Hold, then lift" = "Coinnigh síos, ansin tóg do mhéar";
+"Swipe" = "Svaidhpeáil";
+"Hold, then drag" = "Coinnigh síos, ansin tarraing";
+"Try each gesture" = "Bain triail as gach geáitse";
+"All of them work" = "Oibríonn siad ar fad";
+"Marks show where each click arrives." = "Taispeánann marcanna an áit a shroicheann gach cliceáil.";
+"Close" = "Dún";
+"Click" = "Cliceáil";
+"Double click" = "Déchliceáil";
+"Right click" = "Deaschliceáil";
+"Drag" = "Tarraingt";
+"Scroll" = "Scrolláil";
+"Scrolled  x %ld  y %ld" = "Scrolláilte  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ ag %ld, %ld";
+", off target by %+.0f, %+.0f" = ", amach ón sprioc: %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Tapáil lár na croise. Brúigh Esc chun cealú.";
+"That tap was too far from the cross. Try again." = "Bhí an tapáil sin rófhada ón gcros. Bain triail eile as.";
+"Target %ld of %ld" = "Sprioc %ld as %ld";
+"Calibration saved." = "Sábháladh an calabrú.";
+"The taps did not agree well enough. Start again with the first cross." = "Bhí an iomarca difríochta idir na tapálacha. Tosaigh arís leis an gcéad chros.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Féintástáil TouchStrip, ná bain leis an luch le do thoil";

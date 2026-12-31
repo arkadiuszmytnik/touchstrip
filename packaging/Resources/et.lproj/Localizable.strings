@@ -1,0 +1,92 @@
+/* Estonian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks
+   that every one of them is here with the same placeholders. macOS has no Estonian, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Heledus";
+"Enlarge Picture" = "Suurenda kuva";
+"Enabled" = "Puutesisend";
+"Restore Cursor" = "Taasta kursori asukoht";
+"Hide Cursor While Touching" = "Peida kursor puudutamise ajal";
+"Settings" = "Seaded";
+"Diagnostics" = "Diagnostika";
+"Quit TouchStrip" = "Välju TouchStripist";
+
+/* Under Settings. */
+"Test Screen" = "Testkuva";
+"Calibrate…" = "Kalibreeri…";
+"Reset Calibration" = "Lähtesta kalibreering";
+"Use as Display with Lid Closed" = "Kasuta ekraanina suletud kaane korral";
+"Launch at Login" = "Ava sisselogimisel";
+"Launch at Login could not be changed" = "Valikut „Ava sisselogimisel“ ei saanud muuta";
+"Language" = "Keel";
+"System Language" = "Süsteemi keel";
+"Update Automatically" = "Värskenda automaatselt";
+"Check for Updates…" = "Otsi värskendusi…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ on saadaval";
+"You have version %@. Installing the update restarts TouchStrip." = "Teil on versioon %@. Värskenduse installimine taaskäivitab TouchStripi.";
+"Install" = "Installi";
+"Later" = "Hiljem";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip on ajakohane";
+"Version %@ is the latest." = "Versioon %@ on uusim.";
+"Could not check for updates" = "Värskendusi ei saanud otsida";
+"No release has been published yet." = "Ühtegi väljalaset pole veel avaldatud.";
+"GitHub answered with status %ld." = "GitHub vastas olekukoodiga %ld.";
+"The answer from GitHub could not be read." = "GitHubi vastust ei saanud lugeda.";
+"The update could not be installed" = "Värskendust ei saanud installida";
+"The installer is missing from the app." = "Rakendusest puudub installiprogramm.";
+"The installer ended with status %ld." = "Installiprogramm lõpetas töö olekukoodiga %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Seda TouchStripi koopiat ei saa praeguses asukohas (%@) asendada. Installige TouchStrip installiprogrammiga uuesti.";
+"The full log is in %@." = "Täielik logi: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Kontroller: %@";
+"connected" = "ühendatud";
+"not found" = "ei leitud";
+"released (disabled)" = "vabastatud (puutesisend väljas)";
+"released (needs Accessibility)" = "vabastatud (puudub luba „Accessibility“)";
+"needs Input Monitoring" = "puudub luba „Input Monitoring“";
+"cannot open (0x%08X)" = "ei saa avada (0x%08X)";
+"Display: %ld x %ld" = "Ekraan: %ld x %ld";
+"Display: not found" = "Ekraan: ei leitud";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: luba antud";
+"%@: missing" = "%@: luba puudub";
+"%@: missing, open System Settings…" = "%@: luba puudub, ava „System Settings“…";
+"Granted it? Restart TouchStrip" = "Luba antud? Taaskäivita TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Luba antud? Väljuge TouchStripist ja käivitage see uuesti";
+"TouchStrip could not restart itself." = "TouchStrip ei saanud ennast taaskäivitada.";
+"Version: %@" = "Versioon: %@";
+
+/* The test screen. */
+"Tap" = "Puudutage";
+"Double tap" = "Topeltpuudutage";
+"Hold, then lift" = "Hoidke all, siis tõstke sõrm";
+"Swipe" = "Pühkige sõrmega";
+"Hold, then drag" = "Hoidke all, siis lohistage";
+"Try each gesture" = "Proovige kõiki liigutusi";
+"All of them work" = "Kõik toimivad";
+"Marks show where each click arrives." = "Märgid näitavad, kuhu iga klõps jõuab.";
+"Close" = "Sule";
+"Click" = "Klõps";
+"Double click" = "Topeltklõps";
+"Right click" = "Paremklõps";
+"Drag" = "Lohistamine";
+"Scroll" = "Kerimine";
+"Scrolled  x %ld  y %ld" = "Keritud  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ punktis %ld, %ld";
+", off target by %+.0f, %+.0f" = ", kõrvalekalle sihtmärgist %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Puudutage risti keskkohta. Tühistamiseks vajutage Esc.";
+"That tap was too far from the cross. Try again." = "Puudutus jäi ristist liiga kaugele. Proovige uuesti.";
+"Target %ld of %ld" = "Sihtmärk %ld/%ld";
+"Calibration saved." = "Kalibreering on salvestatud.";
+"The taps did not agree well enough. Start again with the first cross." = "Puudutused erinesid üksteisest liiga palju. Alustage uuesti esimesest ristist.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStripi enesetest, ärge puudutage hiirt";

@@ -1,0 +1,92 @@
+/* Greek. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Greek. */
+
+/* The menu. */
+"Brightness" = "Φωτεινότητα";
+"Enlarge Picture" = "Μεγέθυνση εικόνας";
+"Enabled" = "Είσοδος αφής";
+"Restore Cursor" = "Επαναφορά θέσης δείκτη";
+"Hide Cursor While Touching" = "Απόκρυψη δείκτη κατά το άγγιγμα";
+"Settings" = "Ρυθμίσεις";
+"Diagnostics" = "Διαγνωστικά";
+"Quit TouchStrip" = "Τερματισμός του TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Οθόνη δοκιμής";
+"Calibrate…" = "Βαθμονόμηση…";
+"Reset Calibration" = "Επαναφορά βαθμονόμησης";
+"Use as Display with Lid Closed" = "Χρήση ως οθόνης με κλειστό το καπάκι";
+"Launch at Login" = "Άνοιγμα κατά την είσοδο";
+"Launch at Login could not be changed" = "Δεν ήταν δυνατή η αλλαγή της ρύθμισης «Άνοιγμα κατά την είσοδο»";
+"Language" = "Γλώσσα";
+"System Language" = "Γλώσσα συστήματος";
+"Update Automatically" = "Αυτόματη ενημέρωση";
+"Check for Updates…" = "Έλεγχος για ενημερώσεις…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Το TouchStrip %@ είναι διαθέσιμο";
+"You have version %@. Installing the update restarts TouchStrip." = "Έχετε την έκδοση %@. Η εγκατάσταση της ενημέρωσης επανεκκινεί το TouchStrip.";
+"Install" = "Εγκατάσταση";
+"Later" = "Αργότερα";
+"OK" = "OK";
+"TouchStrip is up to date" = "Το TouchStrip είναι ενημερωμένο";
+"Version %@ is the latest." = "Η έκδοση %@ είναι η πιο πρόσφατη.";
+"Could not check for updates" = "Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις";
+"No release has been published yet." = "Δεν έχει δημοσιευτεί ακόμη καμία έκδοση.";
+"GitHub answered with status %ld." = "Το GitHub απάντησε με κωδικό κατάστασης %ld.";
+"The answer from GitHub could not be read." = "Δεν ήταν δυνατή η ανάγνωση της απάντησης από το GitHub.";
+"The update could not be installed" = "Δεν ήταν δυνατή η εγκατάσταση της ενημέρωσης";
+"The installer is missing from the app." = "Το πρόγραμμα εγκατάστασης λείπει από την εφαρμογή.";
+"The installer ended with status %ld." = "Το πρόγραμμα εγκατάστασης τερματίστηκε με κωδικό κατάστασης %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Δεν είναι δυνατή η αντικατάσταση αυτού του αντιγράφου του TouchStrip στη θέση όπου βρίσκεται (%@). Εγκαταστήστε ξανά το TouchStrip με το πρόγραμμα εγκατάστασης.";
+"The full log is in %@." = "Το πλήρες αρχείο καταγραφής βρίσκεται στο %@.";
+
+/* The state of things. */
+"Controller: %@" = "Ελεγκτής: %@";
+"connected" = "συνδεδεμένος";
+"not found" = "δεν βρέθηκε";
+"released (disabled)" = "αποδεσμεύτηκε (είσοδος αφής ανενεργή)";
+"released (needs Accessibility)" = "αποδεσμεύτηκε (απαιτείται «Προσβασιμότητα»)";
+"needs Input Monitoring" = "απαιτείται «Παρακολούθηση εισόδου»";
+"cannot open (0x%08X)" = "αδύνατο το άνοιγμα (0x%08X)";
+"Display: %ld x %ld" = "Οθόνη: %ld x %ld";
+"Display: not found" = "Οθόνη: δεν βρέθηκε";
+"Accessibility" = "Προσβασιμότητα";
+"Input Monitoring" = "Παρακολούθηση εισόδου";
+"%@: granted" = "%@: δόθηκε άδεια";
+"%@: missing" = "%@: λείπει η άδεια";
+"%@: missing, open System Settings…" = "%@: λείπει η άδεια, άνοιγμα των Ρυθμίσεων συστήματος…";
+"Granted it? Restart TouchStrip" = "Δώσατε άδεια; Επανεκκίνηση του TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Δώσατε άδεια; Τερματίστε το TouchStrip και ανοίξτε το ξανά";
+"TouchStrip could not restart itself." = "Το TouchStrip δεν μπόρεσε να κάνει επανεκκίνηση.";
+"Version: %@" = "Έκδοση: %@";
+
+/* The test screen. */
+"Tap" = "Αγγίξτε";
+"Double tap" = "Αγγίξτε δύο φορές";
+"Hold, then lift" = "Κρατήστε πατημένο και αφήστε";
+"Swipe" = "Σαρώστε";
+"Hold, then drag" = "Κρατήστε πατημένο και σύρετε";
+"Try each gesture" = "Δοκιμάστε κάθε χειρονομία";
+"All of them work" = "Όλες λειτουργούν";
+"Marks show where each click arrives." = "Τα σημάδια δείχνουν πού φτάνει κάθε κλικ.";
+"Close" = "Κλείσιμο";
+"Click" = "Κλικ";
+"Double click" = "Διπλό κλικ";
+"Right click" = "Δεξί κλικ";
+"Drag" = "Μεταφορά";
+"Scroll" = "Κύλιση";
+"Scrolled  x %ld  y %ld" = "Κύλιση  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ στη θέση %ld, %ld";
+", off target by %+.0f, %+.0f" = ", εκτός στόχου κατά %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Αγγίξτε το κέντρο του σταυρονήματος. Πατήστε Esc για ακύρωση.";
+"That tap was too far from the cross. Try again." = "Το άγγιγμα ήταν πολύ μακριά από το σταυρόνημα. Δοκιμάστε ξανά.";
+"Target %ld of %ld" = "Στόχος %ld από %ld";
+"Calibration saved." = "Η βαθμονόμηση αποθηκεύτηκε.";
+"The taps did not agree well enough. Start again with the first cross." = "Τα αγγίγματα διέφεραν πολύ μεταξύ τους. Ξεκινήστε ξανά από το πρώτο σταυρόνημα.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Αυτοέλεγχος του TouchStrip, μην αγγίζετε το ποντίκι";

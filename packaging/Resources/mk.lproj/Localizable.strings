@@ -1,0 +1,92 @@
+/* Macedonian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks
+   that every one of them is here with the same placeholders. macOS has no Macedonian, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Осветленост";
+"Enlarge Picture" = "Зголемувај ја сликата";
+"Enabled" = "Внес со допир";
+"Restore Cursor" = "Враќај го покажувачот";
+"Hide Cursor While Touching" = "Сокривај го покажувачот при допир";
+"Settings" = "Поставки";
+"Diagnostics" = "Дијагностика";
+"Quit TouchStrip" = "Напушти го TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Екран за тестирање";
+"Calibrate…" = "Калибрирај…";
+"Reset Calibration" = "Отстрани ја калибрацијата";
+"Use as Display with Lid Closed" = "Користи како екран при затворен капак";
+"Launch at Login" = "Стартувај при најавување";
+"Launch at Login could not be changed" = "„Стартувај при најавување“ не може да се промени";
+"Language" = "Јазик";
+"System Language" = "Јазик на системот";
+"Update Automatically" = "Ажурирај автоматски";
+"Check for Updates…" = "Провери за ажурирања…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Достапен е TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "Имате верзија %@. Инсталирањето на ажурирањето го рестартира TouchStrip.";
+"Install" = "Инсталирај";
+"Later" = "Подоцна";
+"OK" = "Во ред";
+"TouchStrip is up to date" = "TouchStrip е ажуриран";
+"Version %@ is the latest." = "Верзијата %@ е најнова.";
+"Could not check for updates" = "Проверката за ажурирања не успеа";
+"No release has been published yet." = "Сѐ уште не е објавено ниту едно издание.";
+"GitHub answered with status %ld." = "GitHub одговори со статус %ld.";
+"The answer from GitHub could not be read." = "Одговорот од GitHub не може да се прочита.";
+"The update could not be installed" = "Ажурирањето не можеше да се инсталира";
+"The installer is missing from the app." = "Инсталерот недостасува во апликацијата.";
+"The installer ended with status %ld." = "Инсталерот заврши со статус %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Оваа копија на TouchStrip не може да се замени таму каде што е, во %@. Инсталирајте го TouchStrip повторно со инсталерот.";
+"The full log is in %@." = "Целиот дневник е во %@.";
+
+/* The state of things. */
+"Controller: %@" = "Контролер: %@";
+"connected" = "поврзан";
+"not found" = "не е пронајден";
+"released (disabled)" = "ослободен (внесот со допир е исклучен)";
+"released (needs Accessibility)" = "ослободен (потребна е дозвола „Accessibility“)";
+"needs Input Monitoring" = "потребна е дозвола „Input Monitoring“";
+"cannot open (0x%08X)" = "не може да се отвори (0x%08X)";
+"Display: %ld x %ld" = "Екран: %ld x %ld";
+"Display: not found" = "Екран: не е пронајден";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: дозволено";
+"%@: missing" = "%@: не е дозволено";
+"%@: missing, open System Settings…" = "%@: не е дозволено, отвори „System Settings“…";
+"Granted it? Restart TouchStrip" = "Дозволено? Рестартирај го TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Дозволено? Напуштете го TouchStrip и стартувајте го повторно";
+"TouchStrip could not restart itself." = "TouchStrip не можеше да се рестартира сам.";
+"Version: %@" = "Верзија: %@";
+
+/* The test screen. */
+"Tap" = "Допрете";
+"Double tap" = "Допрете двапати";
+"Hold, then lift" = "Задржете, па подигнете го прстот";
+"Swipe" = "Повлечете со прстот";
+"Hold, then drag" = "Задржете, па влечете";
+"Try each gesture" = "Пробајте го секој гест";
+"All of them work" = "Сите гестови работат";
+"Marks show where each click arrives." = "Ознаките покажуваат каде стигнува секој клик.";
+"Close" = "Затвори";
+"Click" = "Клик";
+"Double click" = "Двоен клик";
+"Right click" = "Десен клик";
+"Drag" = "Влечење";
+"Scroll" = "Лизгање";
+"Scrolled  x %ld  y %ld" = "Лизгано  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ на %ld, %ld";
+", off target by %+.0f, %+.0f" = ", покрај метата за %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Допрете го центарот на крстчето. Притиснете Esc за откажување.";
+"That tap was too far from the cross. Try again." = "Допирот беше предалеку од крстчето. Обидете се повторно.";
+"Target %ld of %ld" = "Мета %ld од %ld";
+"Calibration saved." = "Калибрацијата е зачувана.";
+"The taps did not agree well enough. Start again with the first cross." = "Допирите не се совпаднаа доволно. Почнете повторно од првото крстче.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Самотестирање на TouchStrip, не допирајте го глувчето";

@@ -1,0 +1,92 @@
+/* Russian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Russian. */
+
+/* The menu. */
+"Brightness" = "Яркость";
+"Enlarge Picture" = "Увеличивать изображение";
+"Enabled" = "Сенсорный ввод";
+"Restore Cursor" = "Возвращать указатель на место";
+"Hide Cursor While Touching" = "Скрывать указатель при касании";
+"Settings" = "Настройки";
+"Diagnostics" = "Диагностика";
+"Quit TouchStrip" = "Завершить TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Тестовый экран";
+"Calibrate…" = "Откалибровать…";
+"Reset Calibration" = "Сбросить калибровку";
+"Use as Display with Lid Closed" = "Использовать как дисплей при закрытой крышке";
+"Launch at Login" = "Открывать при входе";
+"Launch at Login could not be changed" = "Не удалось изменить настройку «Открывать при входе»";
+"Language" = "Язык";
+"System Language" = "Язык системы";
+"Update Automatically" = "Обновлять автоматически";
+"Check for Updates…" = "Проверить наличие обновлений…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Доступен TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "У Вас версия %@. После установки обновления TouchStrip перезапустится.";
+"Install" = "Установить";
+"Later" = "Позже";
+"OK" = "ОК";
+"TouchStrip is up to date" = "Обновление TouchStrip не требуется";
+"Version %@ is the latest." = "Установлена новейшая версия: %@.";
+"Could not check for updates" = "Не удалось проверить наличие обновлений";
+"No release has been published yet." = "Еще не опубликовано ни одного выпуска.";
+"GitHub answered with status %ld." = "GitHub вернул код %ld.";
+"The answer from GitHub could not be read." = "Не удалось прочитать ответ GitHub.";
+"The update could not be installed" = "Не удалось установить обновление";
+"The installer is missing from the app." = "В приложении отсутствует установщик.";
+"The installer ended with status %ld." = "Установщик завершил работу с кодом %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Эту копию TouchStrip нельзя заменить там, где она находится (%@). Установите TouchStrip заново с помощью установщика.";
+"The full log is in %@." = "Полный журнал: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Контроллер: %@";
+"connected" = "подключен";
+"not found" = "не найден";
+"released (disabled)" = "освобожден (сенсорный ввод выключен)";
+"released (needs Accessibility)" = "освобожден (нужно разрешение «Универсальный доступ»)";
+"needs Input Monitoring" = "нужно разрешение «Мониторинг ввода»";
+"cannot open (0x%08X)" = "не удается открыть (0x%08X)";
+"Display: %ld x %ld" = "Дисплей: %ld x %ld";
+"Display: not found" = "Дисплей: не найден";
+"Accessibility" = "Универсальный доступ";
+"Input Monitoring" = "Мониторинг ввода";
+"%@: granted" = "%@: разрешено";
+"%@: missing" = "%@: нет разрешения";
+"%@: missing, open System Settings…" = "%@: нет разрешения, открыть Системные настройки…";
+"Granted it? Restart TouchStrip" = "Разрешили? Перезапустить TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Разрешили? Завершите TouchStrip и запустите снова";
+"TouchStrip could not restart itself." = "Приложению TouchStrip не удалось перезапуститься.";
+"Version: %@" = "Версия: %@";
+
+/* The test screen. */
+"Tap" = "Коснитесь";
+"Double tap" = "Коснитесь дважды";
+"Hold, then lift" = "Удерживайте, затем отпустите";
+"Swipe" = "Смахните";
+"Hold, then drag" = "Удерживайте, затем перетяните";
+"Try each gesture" = "Попробуйте каждый жест";
+"All of them work" = "Все жесты работают";
+"Marks show where each click arrives." = "Метки показывают, куда попадает каждое нажатие.";
+"Close" = "Закрыть";
+"Click" = "Нажатие";
+"Double click" = "Двойное нажатие";
+"Right click" = "Нажатие правой кнопкой";
+"Drag" = "Перетягивание";
+"Scroll" = "Прокрутка";
+"Scrolled  x %ld  y %ld" = "Прокручено  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ в точке %ld, %ld";
+", off target by %+.0f, %+.0f" = ", мимо цели на %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Коснитесь центра крестика. Для отмены нажмите Esc.";
+"That tap was too far from the cross. Try again." = "Касание слишком далеко от крестика. Повторите попытку.";
+"Target %ld of %ld" = "Цель %ld из %ld";
+"Calibration saved." = "Калибровка сохранена.";
+"The taps did not agree well enough. Start again with the first cross." = "Касания слишком расходятся. Начните заново с первого крестика.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Самопроверка TouchStrip, не трогайте мышь";

@@ -1,0 +1,92 @@
+/* Finnish. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Finnish. */
+
+/* The menu. */
+"Brightness" = "Kirkkaus";
+"Enlarge Picture" = "Suurenna näkymä";
+"Enabled" = "Kosketussyöte";
+"Restore Cursor" = "Palauta osoitin paikalleen";
+"Hide Cursor While Touching" = "Kätke osoitin kosketettaessa";
+"Settings" = "Asetukset";
+"Diagnostics" = "Vianmääritys";
+"Quit TouchStrip" = "Lopeta TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Testinäyttö";
+"Calibrate…" = "Kalibroi…";
+"Reset Calibration" = "Nollaa kalibrointi";
+"Use as Display with Lid Closed" = "Käytä näyttönä kannen ollessa kiinni";
+"Launch at Login" = "Avaa sisäänkirjauduttaessa";
+"Launch at Login could not be changed" = "Asetusta ”Avaa sisäänkirjauduttaessa” ei voitu muuttaa";
+"Language" = "Kieli";
+"System Language" = "Järjestelmän kieli";
+"Update Automatically" = "Päivitä automaattisesti";
+"Check for Updates…" = "Etsi päivityksiä…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ on saatavilla";
+"You have version %@. Installing the update restarts TouchStrip." = "Sinulla on versio %@. Päivityksen asentaminen käynnistää TouchStripin uudelleen.";
+"Install" = "Asenna";
+"Later" = "Myöhemmin";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip on ajan tasalla";
+"Version %@ is the latest." = "Versio %@ on uusin.";
+"Could not check for updates" = "Päivityksiä ei voitu etsiä";
+"No release has been published yet." = "Yhtään versiota ei ole vielä julkaistu.";
+"GitHub answered with status %ld." = "GitHub vastasi tilakoodilla %ld.";
+"The answer from GitHub could not be read." = "GitHubin vastausta ei voitu lukea.";
+"The update could not be installed" = "Päivitystä ei voitu asentaa";
+"The installer is missing from the app." = "Asennusohjelma puuttuu apista.";
+"The installer ended with status %ld." = "Asennusohjelma päättyi tilakoodiin %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Tätä TouchStripin kopiota ei voi korvata sen nykyisessä sijainnissa (%@). Asenna TouchStrip uudelleen asennusohjelmalla.";
+"The full log is in %@." = "Koko loki: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Kosketusohjain: %@";
+"connected" = "yhdistetty";
+"not found" = "ei löytynyt";
+"released (disabled)" = "vapautettu (kosketussyöte pois päältä)";
+"released (needs Accessibility)" = "vapautettu (Käyttöapu-lupa puuttuu)";
+"needs Input Monitoring" = "Syötteen tarkkailu -lupa puuttuu";
+"cannot open (0x%08X)" = "ei voi avata (0x%08X)";
+"Display: %ld x %ld" = "Näyttö: %ld x %ld";
+"Display: not found" = "Näyttö: ei löytynyt";
+"Accessibility" = "Käyttöapu";
+"Input Monitoring" = "Syötteen tarkkailu";
+"%@: granted" = "%@: lupa myönnetty";
+"%@: missing" = "%@: lupa puuttuu";
+"%@: missing, open System Settings…" = "%@: lupa puuttuu, avaa Järjestelmäasetukset…";
+"Granted it? Restart TouchStrip" = "Lupa myönnetty? Käynnistä TouchStrip uudelleen";
+"Granted it? Quit TouchStrip and start it again" = "Lupa myönnetty? Lopeta TouchStrip ja avaa se uudelleen";
+"TouchStrip could not restart itself." = "TouchStrip ei voinut käynnistää itseään uudelleen.";
+"Version: %@" = "Versio: %@";
+
+/* The test screen. */
+"Tap" = "Napauta";
+"Double tap" = "Kaksoisnapauta";
+"Hold, then lift" = "Pidä painettuna ja nosta sormi";
+"Swipe" = "Pyyhkäise";
+"Hold, then drag" = "Pidä painettuna ja vedä";
+"Try each gesture" = "Kokeile jokaista elettä";
+"All of them work" = "Kaikki toimivat";
+"Marks show where each click arrives." = "Merkit näyttävät, mihin kukin klikkaus osuu.";
+"Close" = "Sulje";
+"Click" = "Klikkaus";
+"Double click" = "Kaksoisklikkaus";
+"Right click" = "Oikea klikkaus";
+"Drag" = "Vetäminen";
+"Scroll" = "Vieritys";
+"Scrolled  x %ld  y %ld" = "Vieritetty  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ kohdassa %ld, %ld";
+", off target by %+.0f, %+.0f" = ", poikkeama kohteesta %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Napauta ristin keskikohtaa. Kumoa painamalla Esc.";
+"That tap was too far from the cross. Try again." = "Napautus osui liian kauas rististä. Yritä uudelleen.";
+"Target %ld of %ld" = "Kohde %ld/%ld";
+"Calibration saved." = "Kalibrointi tallennettu.";
+"The taps did not agree well enough. Start again with the first cross." = "Napautukset poikkesivat liikaa toisistaan. Aloita uudelleen ensimmäisestä rististä.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStripin itsetesti, älä koske hiireen";

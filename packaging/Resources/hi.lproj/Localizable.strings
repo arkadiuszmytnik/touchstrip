@@ -1,0 +1,92 @@
+/* Hindi. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Hindi. */
+
+/* The menu. */
+"Brightness" = "ब्राइटनेस";
+"Enlarge Picture" = "सब कुछ बड़ा दिखाएँ";
+"Enabled" = "टच इनपुट";
+"Restore Cursor" = "पॉइंटर को पिछली जगह लौटाएँ";
+"Hide Cursor While Touching" = "छूते समय पॉइंटर छिपाएँ";
+"Settings" = "सेटिंग";
+"Diagnostics" = "डायग्नॉस्टिक";
+"Quit TouchStrip" = "TouchStrip बंद करें";
+
+/* Under Settings. */
+"Test Screen" = "टेस्ट स्क्रीन";
+"Calibrate…" = "कैलिब्रेट करें…";
+"Reset Calibration" = "कैलिब्रेशन रीसेट करें";
+"Use as Display with Lid Closed" = "ढक्कन बंद होने पर डिस्प्ले की तरह इस्तेमाल करें";
+"Launch at Login" = "लॉगइन पर खोलें";
+"Launch at Login could not be changed" = "“लॉगइन पर खोलें” बदला नहीं जा सका";
+"Language" = "भाषा";
+"System Language" = "सिस्टम भाषा";
+"Update Automatically" = "ऑटोमैटिकली अपडेट करें";
+"Check for Updates…" = "अपडेट जाँचें…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ उपलब्ध है";
+"You have version %@. Installing the update restarts TouchStrip." = "आपके पास संस्करण %@ है। अपडेट इंस्टॉल करने पर TouchStrip रीस्टार्ट होगा।";
+"Install" = "इंस्टॉल करें";
+"Later" = "बाद में";
+"OK" = "ठीक";
+"TouchStrip is up to date" = "TouchStrip अप-टू-डेट है";
+"Version %@ is the latest." = "संस्करण %@ नवीनतम है।";
+"Could not check for updates" = "अपडेट की जाँच नहीं हो सकी";
+"No release has been published yet." = "अभी तक कोई रिलीज़ प्रकाशित नहीं हुई है।";
+"GitHub answered with status %ld." = "GitHub ने स्टेटस %ld के साथ जवाब दिया।";
+"The answer from GitHub could not be read." = "GitHub का जवाब पढ़ा नहीं जा सका।";
+"The update could not be installed" = "अपडेट इंस्टॉल नहीं हो सका";
+"The installer is missing from the app." = "ऐप में इंस्टॉलर मौजूद नहीं है।";
+"The installer ended with status %ld." = "इंस्टॉलर स्टेटस %ld के साथ समाप्त हुआ।";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "TouchStrip की यह कॉपी अपनी मौजूदा जगह (%@) पर बदली नहीं जा सकती। इंस्टॉलर से TouchStrip फिर से इंस्टॉल करें।";
+"The full log is in %@." = "पूरा लॉग %@ में है।";
+
+/* The state of things. */
+"Controller: %@" = "कंट्रोलर: %@";
+"connected" = "कनेक्टेड";
+"not found" = "नहीं मिला";
+"released (disabled)" = "उपयोग में नहीं (टच इनपुट बंद)";
+"released (needs Accessibility)" = "उपयोग में नहीं (ऐक्सेसिबिलिटी की अनुमति चाहिए)";
+"needs Input Monitoring" = "इनपुट मॉनिटरिंग की अनुमति चाहिए";
+"cannot open (0x%08X)" = "खोला नहीं जा सकता (0x%08X)";
+"Display: %ld x %ld" = "डिस्प्ले: %ld x %ld";
+"Display: not found" = "डिस्प्ले: नहीं मिला";
+"Accessibility" = "ऐक्सेसिबिलिटी";
+"Input Monitoring" = "इनपुट मॉनिटरिंग";
+"%@: granted" = "%@: अनुमति है";
+"%@: missing" = "%@: अनुमति नहीं है";
+"%@: missing, open System Settings…" = "%@: अनुमति नहीं है, सिस्टम सेटिंग खोलें…";
+"Granted it? Restart TouchStrip" = "अनुमति दे दी? TouchStrip रीस्टार्ट करें";
+"Granted it? Quit TouchStrip and start it again" = "अनुमति दे दी? TouchStrip बंद करके फिर खोलें";
+"TouchStrip could not restart itself." = "TouchStrip खुद को रीस्टार्ट नहीं कर सका।";
+"Version: %@" = "संस्करण: %@";
+
+/* The test screen. */
+"Tap" = "टैप करें";
+"Double tap" = "डबल टैप करें";
+"Hold, then lift" = "दबाए रखें, फिर उँगली उठाएँ";
+"Swipe" = "स्वाइप करें";
+"Hold, then drag" = "दबाए रखें, फिर ड्रैग करें";
+"Try each gesture" = "हर जेस्चर आज़माएँ";
+"All of them work" = "सभी जेस्चर काम कर रहे हैं";
+"Marks show where each click arrives." = "निशान दिखाते हैं कि हर क्लिक कहाँ पहुँचा।";
+"Close" = "बंद करें";
+"Click" = "क्लिक";
+"Double click" = "डबल क्लिक";
+"Right click" = "दायाँ क्लिक";
+"Drag" = "ड्रैग";
+"Scroll" = "स्क्रोल";
+"Scrolled  x %ld  y %ld" = "स्क्रोल किया गया  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@: %ld, %ld पर";
+", off target by %+.0f, %+.0f" = ", लक्ष्य से %+.0f, %+.0f दूर";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "क्रॉस के केंद्र पर टैप करें। रद्द करने के लिए Esc दबाएँ।";
+"That tap was too far from the cross. Try again." = "वह टैप क्रॉस से बहुत दूर था। फिर कोशिश करें।";
+"Target %ld of %ld" = "लक्ष्य %ld/%ld";
+"Calibration saved." = "कैलिब्रेशन सहेजा गया।";
+"The taps did not agree well enough. Start again with the first cross." = "टैप आपस में ठीक से मेल नहीं खाए। पहले क्रॉस से फिर से शुरू करें।";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip का स्व-परीक्षण जारी है, कृपया माउस न छुएँ";

@@ -1,0 +1,2 @@
+/* English is the language the texts are written in: each text is its own key, see
+   Sources/TouchStrip/Text.swift. This file only tells macOS that the app speaks English. */

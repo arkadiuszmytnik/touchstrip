@@ -1,0 +1,92 @@
+/* Bulgarian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks
+   that every one of them is here with the same placeholders. macOS has no Bulgarian, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Яркост";
+"Enlarge Picture" = "Уголемяване на изображението";
+"Enabled" = "Сензорно въвеждане";
+"Restore Cursor" = "Връщане на показалеца";
+"Hide Cursor While Touching" = "Скриване на показалеца при докосване";
+"Settings" = "Настройки";
+"Diagnostics" = "Диагностика";
+"Quit TouchStrip" = "Изход от TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Тестов екран";
+"Calibrate…" = "Калибриране…";
+"Reset Calibration" = "Нулиране на калибрирането";
+"Use as Display with Lid Closed" = "Използване като дисплей при затворен капак";
+"Launch at Login" = "Стартиране при влизане";
+"Launch at Login could not be changed" = "Настройката „Стартиране при влизане“ не можа да бъде променена";
+"Language" = "Език";
+"System Language" = "Език на системата";
+"Update Automatically" = "Автоматично актуализиране";
+"Check for Updates…" = "Проверка за актуализации…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Наличен е TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "Имате версия %@. Инсталирането на актуализацията рестартира TouchStrip.";
+"Install" = "Инсталиране";
+"Later" = "По-късно";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip е актуален";
+"Version %@ is the latest." = "Версия %@ е най-новата.";
+"Could not check for updates" = "Проверката за актуализации не бе успешна";
+"No release has been published yet." = "Все още няма публикувано издание.";
+"GitHub answered with status %ld." = "GitHub отговори с код на състоянието %ld.";
+"The answer from GitHub could not be read." = "Отговорът от GitHub не можа да бъде прочетен.";
+"The update could not be installed" = "Актуализацията не можа да бъде инсталирана";
+"The installer is missing from the app." = "Инсталаторът липсва в приложението.";
+"The installer ended with status %ld." = "Инсталаторът приключи с код %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Това копие на TouchStrip не може да бъде заменено на сегашното си място (%@). Инсталирайте TouchStrip отново с инсталатора.";
+"The full log is in %@." = "Пълният дневник е в %@.";
+
+/* The state of things. */
+"Controller: %@" = "Контролер: %@";
+"connected" = "свързан";
+"not found" = "не е намерен";
+"released (disabled)" = "освободен (сензорното въвеждане е изключено)";
+"released (needs Accessibility)" = "освободен (нужно е разрешението „Accessibility“)";
+"needs Input Monitoring" = "нужно е разрешението „Input Monitoring“";
+"cannot open (0x%08X)" = "не може да се отвори (0x%08X)";
+"Display: %ld x %ld" = "Дисплей: %ld x %ld";
+"Display: not found" = "Дисплей: не е намерен";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: разрешено";
+"%@: missing" = "%@: няма разрешение";
+"%@: missing, open System Settings…" = "%@: няма разрешение, отворете System Settings…";
+"Granted it? Restart TouchStrip" = "Дадохте ли разрешение? Рестартирайте TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Дадохте ли разрешение? Излезте от TouchStrip и го стартирайте отново";
+"TouchStrip could not restart itself." = "TouchStrip не можа да се рестартира.";
+"Version: %@" = "Версия: %@";
+
+/* The test screen. */
+"Tap" = "Докоснете";
+"Double tap" = "Докоснете два пъти";
+"Hold, then lift" = "Задръжте и отпуснете";
+"Swipe" = "Прекарайте пръст";
+"Hold, then drag" = "Задръжте и плъзнете";
+"Try each gesture" = "Опитайте всеки жест";
+"All of them work" = "Всички работят";
+"Marks show where each click arrives." = "Маркерите показват къде попада всяко щракване.";
+"Close" = "Затваряне";
+"Click" = "Щракване";
+"Double click" = "Двойно щракване";
+"Right click" = "Щракване с десния бутон";
+"Drag" = "Плъзгане";
+"Scroll" = "Превъртане";
+"Scrolled  x %ld  y %ld" = "Превъртяно  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ в точка %ld, %ld";
+", off target by %+.0f, %+.0f" = ", отклонение от целта %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Докоснете центъра на кръстчето. Натиснете Esc за отказ.";
+"That tap was too far from the cross. Try again." = "Това докосване беше твърде далеч от кръстчето. Опитайте отново.";
+"Target %ld of %ld" = "Цел %ld от %ld";
+"Calibration saved." = "Калибрирането е запазено.";
+"The taps did not agree well enough. Start again with the first cross." = "Докосванията се различаваха твърде много. Започнете отново от първото кръстче.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Самопроверка на TouchStrip, не докосвайте мишката";

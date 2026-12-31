@@ -1,0 +1,92 @@
+/* Norwegian Bokmål. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test
+   checks that every one of them is here with the same placeholders. The names of the two
+   permissions are the ones macOS itself uses in Norwegian Bokmål. */
+
+/* The menu. */
+"Brightness" = "Lysstyrke";
+"Enlarge Picture" = "Forstørr visningen";
+"Enabled" = "Berøringsstyring";
+"Restore Cursor" = "Flytt pekeren tilbake";
+"Hide Cursor While Touching" = "Skjul pekeren ved berøring";
+"Settings" = "Innstillinger";
+"Diagnostics" = "Diagnostikk";
+"Quit TouchStrip" = "Avslutt TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Testskjerm";
+"Calibrate…" = "Kalibrer…";
+"Reset Calibration" = "Nullstill kalibrering";
+"Use as Display with Lid Closed" = "Bruk som skjerm når lokket er lukket";
+"Launch at Login" = "Åpne ved pålogging";
+"Launch at Login could not be changed" = "Kunne ikke endre «Åpne ved pålogging»";
+"Language" = "Språk";
+"System Language" = "Systemspråk";
+"Update Automatically" = "Oppdater automatisk";
+"Check for Updates…" = "Søk etter oppdateringer…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ er tilgjengelig";
+"You have version %@. Installing the update restarts TouchStrip." = "Du har versjon %@. TouchStrip starter på nytt når oppdateringen installeres.";
+"Install" = "Installer";
+"Later" = "Senere";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip er oppdatert";
+"Version %@ is the latest." = "Versjon %@ er den nyeste.";
+"Could not check for updates" = "Kunne ikke søke etter oppdateringer";
+"No release has been published yet." = "Ingen versjon er publisert ennå.";
+"GitHub answered with status %ld." = "GitHub svarte med status %ld.";
+"The answer from GitHub could not be read." = "Kunne ikke lese svaret fra GitHub.";
+"The update could not be installed" = "Kunne ikke installere oppdateringen";
+"The installer is missing from the app." = "Installasjonsprogrammet mangler i appen.";
+"The installer ended with status %ld." = "Installasjonsprogrammet ble avsluttet med status %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Denne kopien av TouchStrip kan ikke erstattes der den ligger, i %@. Installer TouchStrip på nytt med installasjonsprogrammet.";
+"The full log is in %@." = "Hele loggen ligger i %@.";
+
+/* The state of things. */
+"Controller: %@" = "Berøringskontroller: %@";
+"connected" = "tilkoblet";
+"not found" = "ikke funnet";
+"released (disabled)" = "frigitt (berøringsstyring slått av)";
+"released (needs Accessibility)" = "frigitt (krever «Tilgjengelighet»)";
+"needs Input Monitoring" = "krever «Inndataovervåkning»";
+"cannot open (0x%08X)" = "kan ikke åpnes (0x%08X)";
+"Display: %ld x %ld" = "Skjerm: %ld x %ld";
+"Display: not found" = "Skjerm: ikke funnet";
+"Accessibility" = "Tilgjengelighet";
+"Input Monitoring" = "Inndataovervåkning";
+"%@: granted" = "%@: tilgang gitt";
+"%@: missing" = "%@: tilgang mangler";
+"%@: missing, open System Settings…" = "%@: tilgang mangler, åpne Systeminnstillinger…";
+"Granted it? Restart TouchStrip" = "Tilgang gitt? Start TouchStrip på nytt";
+"Granted it? Quit TouchStrip and start it again" = "Tilgang gitt? Avslutt TouchStrip og åpne igjen";
+"TouchStrip could not restart itself." = "TouchStrip kunne ikke starte seg selv på nytt.";
+"Version: %@" = "Versjon: %@";
+
+/* The test screen. */
+"Tap" = "Trykk";
+"Double tap" = "Dobbelttrykk";
+"Hold, then lift" = "Hold nede og slipp";
+"Swipe" = "Sveip";
+"Hold, then drag" = "Hold nede og flytt";
+"Try each gesture" = "Prøv hver bevegelse";
+"All of them work" = "Alle virker";
+"Marks show where each click arrives." = "Merkene viser hvor hvert klikk treffer.";
+"Close" = "Lukk";
+"Click" = "Klikk";
+"Double click" = "Dobbeltklikk";
+"Right click" = "Høyreklikk";
+"Drag" = "Flytting";
+"Scroll" = "Rulling";
+"Scrolled  x %ld  y %ld" = "Rullet  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ ved %ld, %ld";
+", off target by %+.0f, %+.0f" = ", bommet på målet med %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Trykk midt på krysset. Trykk på Esc for å avbryte.";
+"That tap was too far from the cross. Try again." = "Trykket var for langt fra krysset. Prøv igjen.";
+"Target %ld of %ld" = "Kryss %ld av %ld";
+"Calibration saved." = "Kalibreringen er lagret.";
+"The taps did not agree well enough. Start again with the first cross." = "Trykkene stemte ikke godt nok overens. Begynn på nytt fra det første krysset.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Selvtest av TouchStrip, ikke rør musen";

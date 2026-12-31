@@ -1,0 +1,92 @@
+/* Slovenian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Slovenian. */
+
+/* The menu. */
+"Brightness" = "Svetlost";
+"Enlarge Picture" = "Povečaj sliko";
+"Enabled" = "Vnos z dotikom";
+"Restore Cursor" = "Obnovi položaj kazalnika";
+"Hide Cursor While Touching" = "Skrij kazalnik med dotikom";
+"Settings" = "Nastavitve";
+"Diagnostics" = "Diagnostika";
+"Quit TouchStrip" = "Zapri aplikacijo TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Preskusni zaslon";
+"Calibrate…" = "Umeri\U00A0…";
+"Reset Calibration" = "Ponastavi umerjanje";
+"Use as Display with Lid Closed" = "Uporabljaj kot zaslon pri zaprtem pokrovu";
+"Launch at Login" = "Odpri ob prijavi";
+"Launch at Login could not be changed" = "Nastavitve »Odpri ob prijavi« ni bilo mogoče spremeniti";
+"Language" = "Jezik";
+"System Language" = "Jezik sistema";
+"Update Automatically" = "Samodejno posodabljaj";
+"Check for Updates…" = "Preveri, ali so na voljo posodobitve\U00A0…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Na voljo je TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "Imate različico %@. Ob namestitvi posodobitve se TouchStrip znova zažene.";
+"Install" = "Namesti";
+"Later" = "Pozneje";
+"OK" = "V redu";
+"TouchStrip is up to date" = "TouchStrip je posodobljen";
+"Version %@ is the latest." = "Različica %@ je najnovejša.";
+"Could not check for updates" = "Iskanje posodobitev ni mogoče";
+"No release has been published yet." = "Objavljena še ni nobena izdaja.";
+"GitHub answered with status %ld." = "GitHub je odgovoril s kodo stanja %ld.";
+"The answer from GitHub could not be read." = "Odgovora iz GitHuba ni bilo mogoče prebrati.";
+"The update could not be installed" = "Posodobitve ni bilo mogoče namestiti";
+"The installer is missing from the app." = "V aplikaciji manjka namestitveni program.";
+"The installer ended with status %ld." = "Namestitveni program se je končal s kodo stanja %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Te kopije aplikacije TouchStrip ni mogoče zamenjati tam, kjer je (%@). Znova namestite TouchStrip z namestitvenim programom.";
+"The full log is in %@." = "Celoten dnevnik: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Krmilnik: %@";
+"connected" = "povezan";
+"not found" = "ni najden";
+"released (disabled)" = "sproščen (vnos z dotikom izklopljen)";
+"released (needs Accessibility)" = "sproščen (manjka dovoljenje »Dostopnost«)";
+"needs Input Monitoring" = "manjka dovoljenje »Spremljanje vnosov«";
+"cannot open (0x%08X)" = "ni mogoče odpreti (0x%08X)";
+"Display: %ld x %ld" = "Zaslon: %ld x %ld";
+"Display: not found" = "Zaslon: ni najden";
+"Accessibility" = "Dostopnost";
+"Input Monitoring" = "Spremljanje vnosov";
+"%@: granted" = "%@: dovoljeno";
+"%@: missing" = "%@: manjka dovoljenje";
+"%@: missing, open System Settings…" = "%@: manjka dovoljenje, odpri Nastavitve sistema\U00A0…";
+"Granted it? Restart TouchStrip" = "Dovoljeno? Znova zaženi TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Dovoljeno? Zaprite TouchStrip in ga znova zaženite";
+"TouchStrip could not restart itself." = "TouchStrip se ni mogel sam znova zagnati.";
+"Version: %@" = "Različica: %@";
+
+/* The test screen. */
+"Tap" = "Tapnite";
+"Double tap" = "Dvotapnite";
+"Hold, then lift" = "Pridržite in dvignite prst";
+"Swipe" = "Podrsnite";
+"Hold, then drag" = "Pridržite in povlecite";
+"Try each gesture" = "Preskusite vsako kretnjo";
+"All of them work" = "Vse delujejo";
+"Marks show where each click arrives." = "Oznake kažejo, kam prispe vsak klik.";
+"Close" = "Zapri";
+"Click" = "Klik";
+"Double click" = "Dvojni klik";
+"Right click" = "Desni klik";
+"Drag" = "Povlek";
+"Scroll" = "Pomik";
+"Scrolled  x %ld  y %ld" = "Pomaknjeno  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ na mestu %ld, %ld";
+", off target by %+.0f, %+.0f" = ", mimo cilja za %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Tapnite sredino križca. Za preklic pritisnite tipko Escape.";
+"That tap was too far from the cross. Try again." = "Ta tap je bil predaleč od križca. Poskusite znova.";
+"Target %ld of %ld" = "Cilj %ld od %ld";
+"Calibration saved." = "Umerjanje je shranjeno.";
+"The taps did not agree well enough. Start again with the first cross." = "Tapi so se preveč razlikovali. Začnite znova pri prvem križcu.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Samopreskus aplikacije TouchStrip, prosimo, ne dotikajte se miške";

@@ -1,0 +1,92 @@
+/* Latvian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks
+   that every one of them is here with the same placeholders. macOS has no Latvian, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Spilgtums";
+"Enlarge Picture" = "Palielināt attēlu";
+"Enabled" = "Skārienievade";
+"Restore Cursor" = "Atjaunot kursora pozīciju";
+"Hide Cursor While Touching" = "Slēpt kursoru pieskaroties";
+"Settings" = "Iestatījumi";
+"Diagnostics" = "Diagnostika";
+"Quit TouchStrip" = "Iziet no TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Testa ekrāns";
+"Calibrate…" = "Kalibrēt…";
+"Reset Calibration" = "Atiestatīt kalibrēšanu";
+"Use as Display with Lid Closed" = "Izmantot kā displeju ar aizvērtu vāku";
+"Launch at Login" = "Palaist pēc pierakstīšanās";
+"Launch at Login could not be changed" = "Neizdevās mainīt iestatījumu „Palaist pēc pierakstīšanās”";
+"Language" = "Valoda";
+"System Language" = "Sistēmas valoda";
+"Update Automatically" = "Atjaunināt automātiski";
+"Check for Updates…" = "Meklēt atjauninājumus…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Pieejams TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "Jums ir versija %@. Pēc atjauninājuma instalēšanas TouchStrip tiks restartēts.";
+"Install" = "Instalēt";
+"Later" = "Vēlāk";
+"OK" = "Labi";
+"TouchStrip is up to date" = "Jums ir jaunākā TouchStrip versija";
+"Version %@ is the latest." = "Versija %@ ir jaunākā.";
+"Could not check for updates" = "Neizdevās pārbaudīt, vai ir atjauninājumi";
+"No release has been published yet." = "Vēl nav publicēts neviens laidiens.";
+"GitHub answered with status %ld." = "GitHub atbildēja ar statusu %ld.";
+"The answer from GitHub could not be read." = "Neizdevās nolasīt GitHub atbildi.";
+"The update could not be installed" = "Neizdevās instalēt atjauninājumu";
+"The installer is missing from the app." = "Lietotnē trūkst instalētāja.";
+"The installer ended with status %ld." = "Instalētājs beidza darbu ar statusu %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Šo TouchStrip kopiju nevar aizstāt tur, kur tā atrodas (%@). Instalējiet TouchStrip vēlreiz, izmantojot instalētāju.";
+"The full log is in %@." = "Pilns žurnāls: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Kontrolleris: %@";
+"connected" = "pievienots";
+"not found" = "nav atrasts";
+"released (disabled)" = "atbrīvots (skārienievade izslēgta)";
+"released (needs Accessibility)" = "atbrīvots (vajadzīga atļauja „Accessibility”)";
+"needs Input Monitoring" = "vajadzīga atļauja „Input Monitoring”";
+"cannot open (0x%08X)" = "nevar atvērt (0x%08X)";
+"Display: %ld x %ld" = "Displejs: %ld x %ld";
+"Display: not found" = "Displejs: nav atrasts";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: atļauja piešķirta";
+"%@: missing" = "%@: nav atļaujas";
+"%@: missing, open System Settings…" = "%@: nav atļaujas, atvērt „System Settings”…";
+"Granted it? Restart TouchStrip" = "Atļauja piešķirta? Restartēt TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Atļauja piešķirta? Izejiet no TouchStrip un palaidiet to vēlreiz";
+"TouchStrip could not restart itself." = "TouchStrip neizdevās restartēties.";
+"Version: %@" = "Versija: %@";
+
+/* The test screen. */
+"Tap" = "Pieskarieties";
+"Double tap" = "Pieskarieties divreiz";
+"Hold, then lift" = "Turiet un atlaidiet";
+"Swipe" = "Pārvelciet ar pirkstu";
+"Hold, then drag" = "Turiet un velciet";
+"Try each gesture" = "Izmēģiniet katru žestu";
+"All of them work" = "Visi darbojas";
+"Marks show where each click arrives." = "Marķieri rāda, kur nonāk katrs klikšķis.";
+"Close" = "Aizvērt";
+"Click" = "Klikšķis";
+"Double click" = "Dubultklikšķis";
+"Right click" = "Klikšķis ar labo pogu";
+"Drag" = "Vilkšana";
+"Scroll" = "Ritināšana";
+"Scrolled  x %ld  y %ld" = "Ritināts  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ punktā %ld, %ld";
+", off target by %+.0f, %+.0f" = ", novirze no mērķa %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Pieskarieties krustiņa centram. Lai atceltu, nospiediet Esc.";
+"That tap was too far from the cross. Try again." = "Pieskāriens bija pārāk tālu no krustiņa. Mēģiniet vēlreiz.";
+"Target %ld of %ld" = "Mērķis %ld no %ld";
+"Calibration saved." = "Kalibrēšanas dati saglabāti.";
+"The taps did not agree well enough. Start again with the first cross." = "Pieskārieni pārāk atšķīrās. Sāciet no jauna ar pirmo krustiņu.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip paštests, lūdzu, neaiztieciet peli";

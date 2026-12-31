@@ -1,0 +1,92 @@
+/* Hungarian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Hungarian. */
+
+/* The menu. */
+"Brightness" = "Fényerő";
+"Enlarge Picture" = "Kép nagyítása";
+"Enabled" = "Érintéses bevitel";
+"Restore Cursor" = "Mutató helyének visszaállítása";
+"Hide Cursor While Touching" = "Mutató elrejtése érintés közben";
+"Settings" = "Beállítások";
+"Diagnostics" = "Diagnosztika";
+"Quit TouchStrip" = "Kilépés a TouchStripből";
+
+/* Under Settings. */
+"Test Screen" = "Tesztképernyő";
+"Calibrate…" = "Kalibrálás…";
+"Reset Calibration" = "Kalibráció törlése";
+"Use as Display with Lid Closed" = "Használat kijelzőként lecsukott fedél mellett";
+"Launch at Login" = "Megnyitás bejelentkezéskor";
+"Launch at Login could not be changed" = "Nem sikerült módosítani a „Megnyitás bejelentkezéskor” beállítást";
+"Language" = "Nyelv";
+"System Language" = "A rendszer nyelve";
+"Update Automatically" = "Automatikus frissítés";
+"Check for Updates…" = "Frissítések keresése…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "A TouchStrip %@ elérhető";
+"You have version %@. Installing the update restarts TouchStrip." = "Az Ön verziója: %@. A frissítés telepítése újraindítja a TouchStripet.";
+"Install" = "Telepítés";
+"Later" = "Később";
+"OK" = "OK";
+"TouchStrip is up to date" = "A TouchStrip naprakész";
+"Version %@ is the latest." = "Ez a legújabb verzió: %@.";
+"Could not check for updates" = "Nem sikerült frissítéseket keresni";
+"No release has been published yet." = "Még nem jelent meg egyetlen kiadás sem.";
+"GitHub answered with status %ld." = "A GitHub a következő állapotkóddal válaszolt: %ld.";
+"The answer from GitHub could not be read." = "Nem sikerült beolvasni a GitHub válaszát.";
+"The update could not be installed" = "Nem sikerült telepíteni a frissítést";
+"The installer is missing from the app." = "A telepítő hiányzik az appból.";
+"The installer ended with status %ld." = "A telepítő a következő állapotkóddal lépett ki: %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "A TouchStrip ezen példánya nem cserélhető le a jelenlegi helyén (%@). Telepítse újra a TouchStripet a telepítővel.";
+"The full log is in %@." = "A teljes napló helye: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Vezérlő: %@";
+"connected" = "csatlakoztatva";
+"not found" = "nem található";
+"released (disabled)" = "felszabadítva (érintéses bevitel kikapcsolva)";
+"released (needs Accessibility)" = "felszabadítva („Kisegítő lehetőségek” engedély szükséges)";
+"needs Input Monitoring" = "„Bemenet figyelése” engedély szükséges";
+"cannot open (0x%08X)" = "nem nyitható meg (0x%08X)";
+"Display: %ld x %ld" = "Kijelző: %ld x %ld";
+"Display: not found" = "Kijelző: nem található";
+"Accessibility" = "Kisegítő lehetőségek";
+"Input Monitoring" = "Bemenet figyelése";
+"%@: granted" = "%@: engedély megadva";
+"%@: missing" = "%@: nincs engedély";
+"%@: missing, open System Settings…" = "%@: nincs engedély, Rendszerbeállítások megnyitása…";
+"Granted it? Restart TouchStrip" = "Engedély megadva? TouchStrip újraindítása";
+"Granted it? Quit TouchStrip and start it again" = "Engedély megadva? Lépjen ki a TouchStripből, majd indítsa el újra";
+"TouchStrip could not restart itself." = "A TouchStrip nem tudta újraindítani magát.";
+"Version: %@" = "Verzió: %@";
+
+/* The test screen. */
+"Tap" = "Koppintson";
+"Double tap" = "Koppintson duplán";
+"Hold, then lift" = "Tartsa lenyomva, majd engedje el";
+"Swipe" = "Legyintsen";
+"Hold, then drag" = "Tartsa lenyomva, majd húzza";
+"Try each gesture" = "Próbálja ki az összes kézmozdulatot";
+"All of them work" = "Mindegyik működik";
+"Marks show where each click arrives." = "A jelölések mutatják, hová érkeznek a kattintások.";
+"Close" = "Bezárás";
+"Click" = "Kattintás";
+"Double click" = "Dupla kattintás";
+"Right click" = "Kattintás a jobb gombbal";
+"Drag" = "Húzás";
+"Scroll" = "Görgetés";
+"Scrolled  x %ld  y %ld" = "Görgetve  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ itt: %ld, %ld";
+", off target by %+.0f, %+.0f" = ", eltérés a célponttól: %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Koppintson a kereszt közepére. A megszakításhoz nyomja meg az Esc billentyűt.";
+"That tap was too far from the cross. Try again." = "A koppintás túl messze volt a kereszttől. Próbálja újra.";
+"Target %ld of %ld" = "Célpont: %ld/%ld";
+"Calibration saved." = "A kalibráció elmentve.";
+"The taps did not agree well enough. Start again with the first cross." = "A koppintások túlságosan eltértek egymástól. Kezdje újra az első kereszttel.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip-önteszt, ne nyúljon az egérhez";

@@ -1,0 +1,92 @@
+/* Japanese. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Japanese. */
+
+/* The menu. */
+"Brightness" = "輝度";
+"Enlarge Picture" = "表示を拡大する";
+"Enabled" = "タッチ入力";
+"Restore Cursor" = "ポインタを元の位置に戻す";
+"Hide Cursor While Touching" = "タッチ中はポインタを隠す";
+"Settings" = "設定";
+"Diagnostics" = "診断";
+"Quit TouchStrip" = "TouchStripを終了";
+
+/* Under Settings. */
+"Test Screen" = "テスト画面";
+"Calibrate…" = "キャリブレーション…";
+"Reset Calibration" = "キャリブレーションをリセット";
+"Use as Display with Lid Closed" = "蓋を閉じているときはディスプレイとして使用する";
+"Launch at Login" = "ログイン時に開く";
+"Launch at Login could not be changed" = "“ログイン時に開く”を変更できませんでした";
+"Language" = "言語";
+"System Language" = "システムの言語";
+"Update Automatically" = "自動的にアップデート";
+"Check for Updates…" = "アップデートを確認…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@を入手できます";
+"You have version %@. Installing the update restarts TouchStrip." = "お使いのバージョンは%@です。アップデートをインストールするとTouchStripが再起動します。";
+"Install" = "インストール";
+"Later" = "あとで";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStripは最新の状態です";
+"Version %@ is the latest." = "バージョン%@が最新です。";
+"Could not check for updates" = "アップデートを確認できません";
+"No release has been published yet." = "リリースはまだ公開されていません。";
+"GitHub answered with status %ld." = "GitHubがステータス%ldを返しました。";
+"The answer from GitHub could not be read." = "GitHubからの応答を読み取れませんでした。";
+"The update could not be installed" = "アップデートをインストールできませんでした";
+"The installer is missing from the app." = "アプリ内にインストーラがありません。";
+"The installer ended with status %ld." = "インストーラがステータス%ldで終了しました。";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "このTouchStripは現在の場所（%@）では置き換えられません。インストーラでTouchStripをインストールし直してください。";
+"The full log is in %@." = "ログの全文は%@にあります。";
+
+/* The state of things. */
+"Controller: %@" = "コントローラ: %@";
+"connected" = "接続済み";
+"not found" = "見つかりません";
+"released (disabled)" = "解放済み（タッチ入力オフ）";
+"released (needs Accessibility)" = "解放済み（アクセシビリティの許可が必要）";
+"needs Input Monitoring" = "入力監視の許可が必要";
+"cannot open (0x%08X)" = "開けません（0x%08X）";
+"Display: %ld x %ld" = "ディスプレイ: %ld x %ld";
+"Display: not found" = "ディスプレイ: 見つかりません";
+"Accessibility" = "アクセシビリティ";
+"Input Monitoring" = "入力監視";
+"%@: granted" = "%@: 許可済み";
+"%@: missing" = "%@: 未許可";
+"%@: missing, open System Settings…" = "%@: 未許可、システム設定を開く…";
+"Granted it? Restart TouchStrip" = "許可しましたか？TouchStripを再起動";
+"Granted it? Quit TouchStrip and start it again" = "許可しましたか？TouchStripを終了して開き直してください";
+"TouchStrip could not restart itself." = "TouchStripを自動で再起動できませんでした。";
+"Version: %@" = "バージョン: %@";
+
+/* The test screen. */
+"Tap" = "タップする";
+"Double tap" = "ダブルタップする";
+"Hold, then lift" = "長押しして離す";
+"Swipe" = "スワイプする";
+"Hold, then drag" = "長押ししてドラッグする";
+"Try each gesture" = "各ジェスチャを試してください";
+"All of them work" = "すべて動作しています";
+"Marks show where each click arrives." = "クリックが届いた位置に印が表示されます。";
+"Close" = "閉じる";
+"Click" = "クリック";
+"Double click" = "ダブルクリック";
+"Right click" = "右クリック";
+"Drag" = "ドラッグ";
+"Scroll" = "スクロール";
+"Scrolled  x %ld  y %ld" = "スクロール量  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@の位置: %ld, %ld";
+", off target by %+.0f, %+.0f" = "、ターゲットからのずれ %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "十字の中心をタップしてください。キャンセルするにはEscキーを押します。";
+"That tap was too far from the cross. Try again." = "タップが十字から離れすぎています。やり直してください。";
+"Target %ld of %ld" = "ターゲット %ld/%ld";
+"Calibration saved." = "キャリブレーションを保存しました。";
+"The taps did not agree well enough. Start again with the first cross." = "タップの位置のばらつきが大きすぎます。最初の十字からやり直してください。";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStripのセルフテスト中です。マウスに触れないでください";

@@ -1,0 +1,92 @@
+/* Catalan. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Catalan. */
+
+/* The menu. */
+"Brightness" = "Brillantor";
+"Enlarge Picture" = "Amplia la visualització";
+"Enabled" = "Entrada tàctil";
+"Restore Cursor" = "Restaura la posició del punter";
+"Hide Cursor While Touching" = "Oculta el punter en tocar";
+"Settings" = "Configuració";
+"Diagnostics" = "Diagnòstic";
+"Quit TouchStrip" = "Surt de TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Pantalla de prova";
+"Calibrate…" = "Calibra…";
+"Reset Calibration" = "Restableix el calibratge";
+"Use as Display with Lid Closed" = "Utilitza com a pantalla amb la tapa tancada";
+"Launch at Login" = "Obre en iniciar la sessió";
+"Launch at Login could not be changed" = "No s’ha pogut canviar “Obre en iniciar la sessió”";
+"Language" = "Idioma";
+"System Language" = "Idioma del sistema";
+"Update Automatically" = "Actualitza automàticament";
+"Check for Updates…" = "Cerca actualitzacions…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ ja està disponible";
+"You have version %@. Installing the update restarts TouchStrip." = "Tens la versió %@. En instal·lar l’actualització, TouchStrip es reinicia.";
+"Install" = "Instal·la";
+"Later" = "Més tard";
+"OK" = "D’acord";
+"TouchStrip is up to date" = "TouchStrip està actualitzat";
+"Version %@ is the latest." = "La versió %@ és la més recent.";
+"Could not check for updates" = "No s’han pogut cercar actualitzacions";
+"No release has been published yet." = "Encara no s’ha publicat cap versió.";
+"GitHub answered with status %ld." = "GitHub ha respost amb el codi %ld.";
+"The answer from GitHub could not be read." = "No s’ha pogut llegir la resposta de GitHub.";
+"The update could not be installed" = "No s’ha pogut instal·lar l’actualització";
+"The installer is missing from the app." = "L’instal·lador no és a l’app.";
+"The installer ended with status %ld." = "L’instal·lador ha acabat amb el codi %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Aquesta còpia de TouchStrip no es pot substituir allà on és, a %@. Torna a instal·lar TouchStrip amb l’instal·lador.";
+"The full log is in %@." = "El registre complet és a %@.";
+
+/* The state of things. */
+"Controller: %@" = "Controlador: %@";
+"connected" = "connectat";
+"not found" = "no s’ha trobat";
+"released (disabled)" = "alliberat (entrada tàctil desactivada)";
+"released (needs Accessibility)" = "alliberat (cal “Accessibilitat”)";
+"needs Input Monitoring" = "cal “Monitoratge dels dispositius d’entrada”";
+"cannot open (0x%08X)" = "no es pot obrir (0x%08X)";
+"Display: %ld x %ld" = "Pantalla: %ld x %ld";
+"Display: not found" = "Pantalla: no s’ha trobat";
+"Accessibility" = "Accessibilitat";
+"Input Monitoring" = "Monitoratge dels dispositius d’entrada";
+"%@: granted" = "%@: permís concedit";
+"%@: missing" = "%@: falta el permís";
+"%@: missing, open System Settings…" = "%@: falta el permís, obre Configuració del Sistema…";
+"Granted it? Restart TouchStrip" = "Permís concedit? Reinicia TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Permís concedit? Surt de TouchStrip i torna’l a obrir";
+"TouchStrip could not restart itself." = "TouchStrip no s’ha pogut reiniciar.";
+"Version: %@" = "Versió: %@";
+
+/* The test screen. */
+"Tap" = "Toca";
+"Double tap" = "Toca dues vegades";
+"Hold, then lift" = "Mantén premut i aixeca el dit";
+"Swipe" = "Llisca";
+"Hold, then drag" = "Mantén premut i arrossega";
+"Try each gesture" = "Prova cada gest";
+"All of them work" = "Tots funcionen";
+"Marks show where each click arrives." = "Les marques mostren on arriba cada clic.";
+"Close" = "Tanca";
+"Click" = "Clic";
+"Double click" = "Doble clic";
+"Right click" = "Clic dret";
+"Drag" = "Arrossegament";
+"Scroll" = "Desplaçament";
+"Scrolled  x %ld  y %ld" = "Desplaçament total  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ a %ld, %ld";
+", off target by %+.0f, %+.0f" = ", a %+.0f, %+.0f de l’objectiu";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Toca el centre de la creu. Prem Esc per cancel·lar.";
+"That tap was too far from the cross. Try again." = "Has tocat massa lluny de la creu. Torna-ho a provar.";
+"Target %ld of %ld" = "Objectiu %ld de %ld";
+"Calibration saved." = "Calibratge desat.";
+"The taps did not agree well enough. Start again with the first cross." = "Els tocs no coincidien prou. Torna a començar per la primera creu.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Autotest de TouchStrip, no toquis el ratolí";

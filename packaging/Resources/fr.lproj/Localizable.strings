@@ -1,0 +1,92 @@
+/* French. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in French. */
+
+/* The menu. */
+"Brightness" = "Luminosité";
+"Enlarge Picture" = "Agrandir l’affichage";
+"Enabled" = "Saisie tactile";
+"Restore Cursor" = "Replacer le pointeur";
+"Hide Cursor While Touching" = "Masquer le pointeur au toucher";
+"Settings" = "Réglages";
+"Diagnostics" = "Diagnostic";
+"Quit TouchStrip" = "Quitter TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Écran de test";
+"Calibrate…" = "Étalonner…";
+"Reset Calibration" = "Réinitialiser l’étalonnage";
+"Use as Display with Lid Closed" = "Utiliser comme écran avec le capot fermé";
+"Launch at Login" = "Ouvrir avec la session";
+"Launch at Login could not be changed" = "Impossible de modifier « Ouvrir avec la session »";
+"Language" = "Langue";
+"System Language" = "Langue du système";
+"Update Automatically" = "Mettre à jour automatiquement";
+"Check for Updates…" = "Rechercher les mises à jour…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ est disponible";
+"You have version %@. Installing the update restarts TouchStrip." = "Vous avez la version %@. L’installation de la mise à jour relance TouchStrip.";
+"Install" = "Installer";
+"Later" = "Plus tard";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip est à jour";
+"Version %@ is the latest." = "La version %@ est la plus récente.";
+"Could not check for updates" = "Impossible de rechercher les mises à jour";
+"No release has been published yet." = "Aucune version n’a encore été publiée.";
+"GitHub answered with status %ld." = "GitHub a répondu avec le code %ld.";
+"The answer from GitHub could not be read." = "Impossible de lire la réponse de GitHub.";
+"The update could not be installed" = "Impossible d’installer la mise à jour";
+"The installer is missing from the app." = "Le programme d’installation est absent de l’app.";
+"The installer ended with status %ld." = "Le programme d’installation s’est terminé avec le code %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Impossible de remplacer cette copie de TouchStrip à son emplacement, dans %@. Réinstallez TouchStrip avec le programme d’installation.";
+"The full log is in %@." = "Le journal complet se trouve dans %@.";
+
+/* The state of things. */
+"Controller: %@" = "Contrôleur : %@";
+"connected" = "connecté";
+"not found" = "introuvable";
+"released (disabled)" = "libéré (saisie tactile désactivée)";
+"released (needs Accessibility)" = "libéré (nécessite « Accessibilité »)";
+"needs Input Monitoring" = "nécessite « Surveillance de l’entrée »";
+"cannot open (0x%08X)" = "ouverture impossible (0x%08X)";
+"Display: %ld x %ld" = "Écran : %ld x %ld";
+"Display: not found" = "Écran : introuvable";
+"Accessibility" = "Accessibilité";
+"Input Monitoring" = "Surveillance de l’entrée";
+"%@: granted" = "%@ : accès accordé";
+"%@: missing" = "%@ : accès non accordé";
+"%@: missing, open System Settings…" = "%@ : accès non accordé, ouvrir Réglages Système…";
+"Granted it? Restart TouchStrip" = "Accès accordé ? Relancer TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Accès accordé ? Quittez TouchStrip et rouvrez-le";
+"TouchStrip could not restart itself." = "TouchStrip n’a pas pu se relancer.";
+"Version: %@" = "Version : %@";
+
+/* The test screen. */
+"Tap" = "Toucher";
+"Double tap" = "Toucher deux fois";
+"Hold, then lift" = "Maintenir, puis lever le doigt";
+"Swipe" = "Balayer";
+"Hold, then drag" = "Maintenir, puis faire glisser";
+"Try each gesture" = "Essayez chaque geste";
+"All of them work" = "Tous les gestes fonctionnent";
+"Marks show where each click arrives." = "Les repères montrent où arrive chaque clic.";
+"Close" = "Fermer";
+"Click" = "Clic";
+"Double click" = "Double-clic";
+"Right click" = "Clic droit";
+"Drag" = "Glissement";
+"Scroll" = "Défilement";
+"Scrolled  x %ld  y %ld" = "Défilement total  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ en %ld, %ld";
+", off target by %+.0f, %+.0f" = ", à %+.0f, %+.0f de la cible";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Touchez le centre de la croix. Appuyez sur Esc pour annuler.";
+"That tap was too far from the cross. Try again." = "Vous avez touché trop loin de la croix. Réessayez.";
+"Target %ld of %ld" = "Cible %ld sur %ld";
+"Calibration saved." = "Étalonnage enregistré.";
+"The taps did not agree well enough. Start again with the first cross." = "Les points touchés ne concordent pas assez. Recommencez à partir de la première croix.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Test automatique de TouchStrip, ne touchez pas à la souris";

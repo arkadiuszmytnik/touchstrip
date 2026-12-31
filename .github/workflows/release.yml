@@ -1,0 +1,45 @@
+name: Release
+
+# Pushing a tag such as v0.2.0 builds the app for Apple silicon and Intel, tests it, tries the
+# installer on the result and publishes a release with the archive, its checksum and the installer.
+# The page of the release opens with .github/release-notes.md.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that the tag names the version of the app
+        run: |
+          version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' packaging/Info.plist)"
+          if [[ "v$version" != "$GITHUB_REF_NAME" ]]; then
+            echo "The tag is $GITHUB_REF_NAME, but packaging/Info.plist says $version." >&2
+            exit 1
+          fi
+      - name: Test
+        run: swift test
+      - name: Package
+        run: bash scripts/package-release.sh
+        env:
+          SWIFT_BUILD_FLAGS: --arch arm64 --arch x86_64
+      - name: Check that it runs on both kinds of Mac
+        run: |
+          binary=build/TouchStrip.app/Contents/MacOS/TouchStrip
+          lipo "$binary" -verify_arch arm64
+          lipo "$binary" -verify_arch x86_64
+      - name: Try the installer on the archive
+        run: bash scripts/test-install.sh --archive build/TouchStrip.zip
+      - name: Publish
+        run: >
+          gh release create "$GITHUB_REF_NAME"
+          build/TouchStrip.zip build/TouchStrip.zip.sha256 scripts/install.sh
+          --title "TouchStrip ${GITHUB_REF_NAME#v}" --generate-notes
+          --notes "$(cat .github/release-notes.md)"
+        env:
+          GH_TOKEN: ${{ github.token }}

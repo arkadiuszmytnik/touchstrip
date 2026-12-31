@@ -1,0 +1,92 @@
+/* Maltese. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. macOS has no Maltese, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Luminożità";
+"Enlarge Picture" = "Kabbar l-immaġni";
+"Enabled" = "Input bil-mess";
+"Restore Cursor" = "Reġġa’ l-kursur f’postu";
+"Hide Cursor While Touching" = "Aħbi l-kursur waqt il-mess";
+"Settings" = "Settings";
+"Diagnostics" = "Dijanjostika";
+"Quit TouchStrip" = "Oħroġ minn TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Skrin tat-test";
+"Calibrate…" = "Ikkalibra…";
+"Reset Calibration" = "Irrisettja l-kalibrazzjoni";
+"Use as Display with Lid Closed" = "Uża bħala skrin bl-għatu magħluq";
+"Launch at Login" = "Iftaħ mal-login";
+"Launch at Login could not be changed" = "L-għażla “Iftaħ mal-login” ma setgħetx tinbidel";
+"Language" = "Lingwa";
+"System Language" = "Lingwa tas-sistema";
+"Update Automatically" = "Aġġorna awtomatikament";
+"Check for Updates…" = "Iċċekkja għal aġġornamenti…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ huwa disponibbli";
+"You have version %@. Installing the update restarts TouchStrip." = "Għandek il-verżjoni %@. Meta jiġi installat l-aġġornament, TouchStrip jerġa’ jibda.";
+"Install" = "Installa";
+"Later" = "Aktar tard";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip huwa aġġornat";
+"Version %@ is the latest." = "Il-verżjoni %@ hija l-aktar reċenti.";
+"Could not check for updates" = "Ma kienx possibbli l-iċċekkjar għal aġġornamenti";
+"No release has been published yet." = "Għadha ma ġiet ippubblikata ebda verżjoni.";
+"GitHub answered with status %ld." = "GitHub wieġeb bl-istatus %ld.";
+"The answer from GitHub could not be read." = "It-tweġiba minn GitHub ma setgħetx tinqara.";
+"The update could not be installed" = "L-aġġornament ma setax jiġi installat";
+"The installer is missing from the app." = "L-installatur huwa nieqes mill-app.";
+"The installer ended with status %ld." = "L-installatur spiċċa bl-istatus %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Din il-kopja ta’ TouchStrip ma tistax tiġi sostitwita fejn qiegħda, fil-folder %@. Erġa’ installa TouchStrip bl-installatur.";
+"The full log is in %@." = "Il-log sħiħ jinsab hawn: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Kontrollur: %@";
+"connected" = "konness";
+"not found" = "ma nstabx";
+"released (disabled)" = "rilaxxat (input bil-mess mitfi)";
+"released (needs Accessibility)" = "rilaxxat (jeħtieġ “Accessibility”)";
+"needs Input Monitoring" = "jeħtieġ “Input Monitoring”";
+"cannot open (0x%08X)" = "ma jistax jinfetaħ (0x%08X)";
+"Display: %ld x %ld" = "Skrin: %ld x %ld";
+"Display: not found" = "Skrin: ma nstabx";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: permess mogħti";
+"%@: missing" = "%@: permess nieqes";
+"%@: missing, open System Settings…" = "%@: permess nieqes, iftaħ “System Settings”…";
+"Granted it? Restart TouchStrip" = "Tajt il-permess? Erġa’ ibda TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Tajt il-permess? Oħroġ minn TouchStrip u erġa’ iftħu";
+"TouchStrip could not restart itself." = "TouchStrip ma setax jerġa’ jibda waħdu.";
+"Version: %@" = "Verżjoni: %@";
+
+/* The test screen. */
+"Tap" = "Tektek";
+"Double tap" = "Tektek darbtejn";
+"Hold, then lift" = "Żomm, imbagħad erfa’ sebgħek";
+"Swipe" = "Żerżaq";
+"Hold, then drag" = "Żomm, imbagħad kaxkar";
+"Try each gesture" = "Ipprova kull ġest";
+"All of them work" = "Kollha jaħdmu";
+"Marks show where each click arrives." = "Is-sinjali juru fejn jasal kull klikk.";
+"Close" = "Agħlaq";
+"Click" = "Klikk";
+"Double click" = "Klikk doppju";
+"Right click" = "Klikk tal-lemin";
+"Drag" = "Tkaxkir";
+"Scroll" = "Skrolljar";
+"Scrolled  x %ld  y %ld" = "Skrolljat  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ fil-punt %ld, %ld";
+", off target by %+.0f, %+.0f" = ", barra mill-mira b’%+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Tektek fiċ-ċentru tas-salib. Agħfas Esc biex tikkanċella.";
+"That tap was too far from the cross. Try again." = "Dik it-tektika kienet ’il bogħod wisq mis-salib. Erġa’ pprova.";
+"Target %ld of %ld" = "Mira %ld minn %ld";
+"Calibration saved." = "Il-kalibrazzjoni ġiet issejvjata.";
+"The taps did not agree well enough. Start again with the first cross." = "It-tektikiet kienu differenti wisq minn xulxin. Erġa’ ibda mill-ewwel salib.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Awtotest ta’ TouchStrip, jekk jogħġbok tmissx il-maws";

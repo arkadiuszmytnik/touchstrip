@@ -1,0 +1,92 @@
+/* Lithuanian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks
+   that every one of them is here with the same placeholders. macOS has no Lithuanian, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Ryškumas";
+"Enlarge Picture" = "Didinti vaizdą";
+"Enabled" = "Lietimo įvestis";
+"Restore Cursor" = "Grąžinti žymiklį";
+"Hide Cursor While Touching" = "Slėpti žymiklį liečiant";
+"Settings" = "Nustatymai";
+"Diagnostics" = "Diagnostika";
+"Quit TouchStrip" = "Išeiti iš TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Bandymo ekranas";
+"Calibrate…" = "Kalibruoti…";
+"Reset Calibration" = "Pašalinti kalibravimą";
+"Use as Display with Lid Closed" = "Naudoti kaip ekraną uždarius dangtį";
+"Launch at Login" = "Paleisti prisijungus";
+"Launch at Login could not be changed" = "Nepavyko pakeisti nustatymo „Paleisti prisijungus“";
+"Language" = "Kalba";
+"System Language" = "Sistemos kalba";
+"Update Automatically" = "Atnaujinti automatiškai";
+"Check for Updates…" = "Tikrinti, ar yra atnaujinimų…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "Yra nauja TouchStrip versija: %@";
+"You have version %@. Installing the update restarts TouchStrip." = "Turite %@ versiją. Įdiegus atnaujinimą, TouchStrip programa bus paleista iš naujo.";
+"Install" = "Įdiegti";
+"Later" = "Vėliau";
+"OK" = "Gerai";
+"TouchStrip is up to date" = "Turite naujausią TouchStrip versiją";
+"Version %@ is the latest." = "Versija %@ yra naujausia.";
+"Could not check for updates" = "Nepavyko patikrinti, ar yra atnaujinimų";
+"No release has been published yet." = "Dar neišleista nė viena versija.";
+"GitHub answered with status %ld." = "GitHub atsakė būsenos kodu %ld.";
+"The answer from GitHub could not be read." = "Nepavyko perskaityti GitHub atsakymo.";
+"The update could not be installed" = "Nepavyko įdiegti atnaujinimo";
+"The installer is missing from the app." = "Programoje trūksta diegimo programos.";
+"The installer ended with status %ld." = "Diegimo programa baigė darbą su kodu %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Šios TouchStrip kopijos negalima pakeisti ten, kur ji yra (%@). Įdiekite TouchStrip iš naujo naudodami diegimo programą.";
+"The full log is in %@." = "Visą žurnalą rasite čia: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Valdiklis: %@";
+"connected" = "prijungtas";
+"not found" = "nerastas";
+"released (disabled)" = "atlaisvintas (lietimo įvestis išjungta)";
+"released (needs Accessibility)" = "atlaisvintas (reikia leidimo „Accessibility“)";
+"needs Input Monitoring" = "reikia leidimo „Input Monitoring“";
+"cannot open (0x%08X)" = "nepavyksta atidaryti (0x%08X)";
+"Display: %ld x %ld" = "Ekranas: %ld x %ld";
+"Display: not found" = "Ekranas: nerastas";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: leidimas suteiktas";
+"%@: missing" = "%@: nėra leidimo";
+"%@: missing, open System Settings…" = "%@: nėra leidimo, atidarykite System Settings…";
+"Granted it? Restart TouchStrip" = "Suteikėte leidimą? Paleiskite TouchStrip iš naujo";
+"Granted it? Quit TouchStrip and start it again" = "Suteikėte leidimą? Išeikite iš TouchStrip ir paleiskite vėl";
+"TouchStrip could not restart itself." = "Nepavyko iš naujo paleisti TouchStrip.";
+"Version: %@" = "Versija: %@";
+
+/* The test screen. */
+"Tap" = "Bakstelėkite";
+"Double tap" = "Bakstelėkite du kartus";
+"Hold, then lift" = "Palaikykite ir atleiskite";
+"Swipe" = "Perbraukite";
+"Hold, then drag" = "Palaikykite ir vilkite";
+"Try each gesture" = "Išbandykite kiekvieną gestą";
+"All of them work" = "Visi veikia";
+"Marks show where each click arrives." = "Žymės rodo, kur patenka kiekvienas spustelėjimas.";
+"Close" = "Uždaryti";
+"Click" = "Spustelėjimas";
+"Double click" = "Dvigubas spustelėjimas";
+"Right click" = "Spustelėjimas dešiniuoju mygtuku";
+"Drag" = "Vilkimas";
+"Scroll" = "Slinkimas";
+"Scrolled  x %ld  y %ld" = "Paslinkta  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ taške %ld, %ld";
+", off target by %+.0f, %+.0f" = ", nuokrypis nuo taikinio %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Bakstelėkite kryžiuko centrą. Norėdami atšaukti, paspauskite Esc.";
+"That tap was too far from the cross. Try again." = "Bakstelėjote per toli nuo kryžiuko. Bandykite dar kartą.";
+"Target %ld of %ld" = "Taikinys %ld iš %ld";
+"Calibration saved." = "Kalibravimas įrašytas.";
+"The taps did not agree well enough. Start again with the first cross." = "Bakstelėjimai per daug skyrėsi. Pradėkite iš naujo nuo pirmo kryžiuko.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip savitikra, nelieskite pelės";

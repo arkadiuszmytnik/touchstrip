@@ -1,0 +1,92 @@
+/* Slovak. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Slovak. */
+
+/* The menu. */
+"Brightness" = "Jas";
+"Enlarge Picture" = "Zväčšovať obraz";
+"Enabled" = "Ovládanie dotykom";
+"Restore Cursor" = "Obnovovať polohu kurzora";
+"Hide Cursor While Touching" = "Skrývať kurzor pri dotyku";
+"Settings" = "Nastavenia";
+"Diagnostics" = "Diagnostika";
+"Quit TouchStrip" = "Ukončiť TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Testovacia obrazovka";
+"Calibrate…" = "Kalibrovať…";
+"Reset Calibration" = "Resetovať kalibráciu";
+"Use as Display with Lid Closed" = "Používať ako displej pri zatvorenom veku";
+"Launch at Login" = "Otvoriť po prihlásení";
+"Launch at Login could not be changed" = "Nastavenie „Otvoriť po prihlásení“ sa nepodarilo zmeniť";
+"Language" = "Jazyk";
+"System Language" = "Systémový jazyk";
+"Update Automatically" = "Aktualizovať automaticky";
+"Check for Updates…" = "Vyhľadať aktualizácie…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "K dispozícii je TouchStrip %@";
+"You have version %@. Installing the update restarts TouchStrip." = "Máte verziu %@. Pri inštalácii aktualizácie sa TouchStrip reštartuje.";
+"Install" = "Inštalovať";
+"Later" = "Neskôr";
+"OK" = "Potvrdiť";
+"TouchStrip is up to date" = "TouchStrip je aktuálny";
+"Version %@ is the latest." = "Verzia %@ je najnovšia.";
+"Could not check for updates" = "Nie je možné vyhľadať aktualizácie";
+"No release has been published yet." = "Zatiaľ nebolo zverejnené žiadne vydanie.";
+"GitHub answered with status %ld." = "GitHub odpovedal stavovým kódom %ld.";
+"The answer from GitHub could not be read." = "Odpoveď z GitHubu sa nepodarilo prečítať.";
+"The update could not be installed" = "Aktualizáciu sa nepodarilo nainštalovať";
+"The installer is missing from the app." = "V aplikácii chýba inštalátor.";
+"The installer ended with status %ld." = "Inštalátor skončil so stavovým kódom %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Túto kópiu aplikácie TouchStrip nie je možné nahradiť tam, kde je (%@). Nainštalujte TouchStrip znovu pomocou inštalátora.";
+"The full log is in %@." = "Úplný záznam: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Radič: %@";
+"connected" = "pripojený";
+"not found" = "nenájdený";
+"released (disabled)" = "uvoľnený (ovládanie dotykom vypnuté)";
+"released (needs Accessibility)" = "uvoľnený (chýba oprávnenie „Prístupnosť“)";
+"needs Input Monitoring" = "chýba oprávnenie „Monitorovanie vstupu“";
+"cannot open (0x%08X)" = "nie je možné otvoriť (0x%08X)";
+"Display: %ld x %ld" = "Displej: %ld x %ld";
+"Display: not found" = "Displej: nenájdený";
+"Accessibility" = "Prístupnosť";
+"Input Monitoring" = "Monitorovanie vstupu";
+"%@: granted" = "%@: udelené";
+"%@: missing" = "%@: neudelené";
+"%@: missing, open System Settings…" = "%@: neudelené, otvoriť Systémové nastavenia…";
+"Granted it? Restart TouchStrip" = "Udelené? Reštartovať TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Udelené? Ukončite TouchStrip a spustite ho znovu";
+"TouchStrip could not restart itself." = "TouchStrip sa nedokázal sám reštartovať.";
+"Version: %@" = "Verzia: %@";
+
+/* The test screen. */
+"Tap" = "Klepnite";
+"Double tap" = "Klepnite dvakrát";
+"Hold, then lift" = "Podržte a zdvihnite prst";
+"Swipe" = "Potiahnite prstom";
+"Hold, then drag" = "Podržte a ťahajte";
+"Try each gesture" = "Vyskúšajte každé gesto";
+"All of them work" = "Všetky fungujú";
+"Marks show where each click arrives." = "Značky ukazujú, kam dopadne každé kliknutie.";
+"Close" = "Zatvoriť";
+"Click" = "Kliknutie";
+"Double click" = "Dvojité kliknutie";
+"Right click" = "Kliknutie pravým tlačidlom";
+"Drag" = "Ťahanie";
+"Scroll" = "Rolovanie";
+"Scrolled  x %ld  y %ld" = "Prerolované  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ na pozícii %ld, %ld";
+", off target by %+.0f, %+.0f" = ", mimo cieľa o %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Klepnite na stred krížika. Kalibráciu zrušíte klávesom Escape.";
+"That tap was too far from the cross. Try again." = "Toto klepnutie bolo od krížika príliš ďaleko. Skúste to znovu.";
+"Target %ld of %ld" = "Cieľ %ld z %ld";
+"Calibration saved." = "Kalibrácia uložená.";
+"The taps did not agree well enough. Start again with the first cross." = "Klepnutia sa príliš líšili. Začnite znovu od prvého krížika.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Autotest TouchStrip, nedotýkajte sa, prosím, myši";

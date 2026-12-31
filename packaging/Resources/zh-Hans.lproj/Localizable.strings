@@ -1,0 +1,92 @@
+/* Chinese (Simplified). The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Chinese (Simplified). */
+
+/* The menu. */
+"Brightness" = "亮度";
+"Enlarge Picture" = "放大画面";
+"Enabled" = "触控输入";
+"Restore Cursor" = "恢复指针位置";
+"Hide Cursor While Touching" = "触控时隐藏指针";
+"Settings" = "设置";
+"Diagnostics" = "诊断";
+"Quit TouchStrip" = "退出TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "测试界面";
+"Calibrate…" = "校准…";
+"Reset Calibration" = "还原校准";
+"Use as Display with Lid Closed" = "合盖时用作显示器";
+"Launch at Login" = "登录时打开";
+"Launch at Login could not be changed" = "无法更改“登录时打开”";
+"Language" = "语言";
+"System Language" = "系统语言";
+"Update Automatically" = "自动更新";
+"Check for Updates…" = "检查更新…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@可供使用";
+"You have version %@. Installing the update restarts TouchStrip." = "你的版本是%@。安装更新会重启TouchStrip。";
+"Install" = "安装";
+"Later" = "稍后";
+"OK" = "好";
+"TouchStrip is up to date" = "TouchStrip已是最新版本";
+"Version %@ is the latest." = "版本%@是最新版本。";
+"Could not check for updates" = "无法检查更新";
+"No release has been published yet." = "尚未发布任何版本。";
+"GitHub answered with status %ld." = "GitHub返回了状态码%ld。";
+"The answer from GitHub could not be read." = "无法读取GitHub的回复。";
+"The update could not be installed" = "无法安装更新";
+"The installer is missing from the app." = "App中缺少安装器。";
+"The installer ended with status %ld." = "安装器已退出，状态码为%ld。";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "无法在当前位置（%@）替换此TouchStrip副本。请使用安装器重新安装TouchStrip。";
+"The full log is in %@." = "完整日志位于%@。";
+
+/* The state of things. */
+"Controller: %@" = "控制器：%@";
+"connected" = "已连接";
+"not found" = "未找到";
+"released (disabled)" = "已释放（触控输入已关闭）";
+"released (needs Accessibility)" = "已释放（需要“无障碍”权限）";
+"needs Input Monitoring" = "需要“输入监控”权限";
+"cannot open (0x%08X)" = "无法打开（0x%08X）";
+"Display: %ld x %ld" = "显示器：%ld x %ld";
+"Display: not found" = "显示器：未找到";
+"Accessibility" = "无障碍";
+"Input Monitoring" = "输入监控";
+"%@: granted" = "%@：已授权";
+"%@: missing" = "%@：未授权";
+"%@: missing, open System Settings…" = "%@：未授权，打开系统设置…";
+"Granted it? Restart TouchStrip" = "已授权？重启TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "已授权？退出TouchStrip后重新打开";
+"TouchStrip could not restart itself." = "TouchStrip无法自行重启。";
+"Version: %@" = "版本：%@";
+
+/* The test screen. */
+"Tap" = "轻点";
+"Double tap" = "轻点两下";
+"Hold, then lift" = "按住后松开";
+"Swipe" = "轻扫";
+"Hold, then drag" = "按住后拖移";
+"Try each gesture" = "试试每个手势";
+"All of them work" = "全部正常";
+"Marks show where each click arrives." = "标记显示每次点按的落点。";
+"Close" = "关闭";
+"Click" = "点按";
+"Double click" = "连按";
+"Right click" = "右键点按";
+"Drag" = "拖移";
+"Scroll" = "滚动";
+"Scrolled  x %ld  y %ld" = "已滚动  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@位于 %ld, %ld";
+", off target by %+.0f, %+.0f" = "，偏离目标 %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "轻点十字中心。按Esc键取消。";
+"That tap was too far from the cross. Try again." = "这次轻点离十字太远。请重试。";
+"Target %ld of %ld" = "第%ld个目标，共%ld个";
+"Calibration saved." = "校准已保存。";
+"The taps did not agree well enough. Start again with the first cross." = "几次轻点的位置不够一致。请从第一个十字重新开始。";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "TouchStrip正在自检，请勿触碰鼠标";

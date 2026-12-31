@@ -1,0 +1,92 @@
+/* Arabic. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Arabic. */
+
+/* The menu. */
+"Brightness" = "الإضاءة";
+"Enlarge Picture" = "تكبير الصورة";
+"Enabled" = "الإدخال باللمس";
+"Restore Cursor" = "استعادة موضع المؤشر";
+"Hide Cursor While Touching" = "إخفاء المؤشر أثناء اللمس";
+"Settings" = "الإعدادات";
+"Diagnostics" = "التشخيصات";
+"Quit TouchStrip" = "إنهاء TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "شاشة الاختبار";
+"Calibrate…" = "معايرة…";
+"Reset Calibration" = "إعادة تعيين المعايرة";
+"Use as Display with Lid Closed" = "الاستخدام كشاشة عرض عند إغلاق الغطاء";
+"Launch at Login" = "فتح عند الدخول";
+"Launch at Login could not be changed" = "تعذر تغيير \"فتح عند الدخول\"";
+"Language" = "اللغة";
+"System Language" = "لغة النظام";
+"Update Automatically" = "التحديث تلقائيًا";
+"Check for Updates…" = "البحث عن تحديثات…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "\U2066TouchStrip %@\U2069 متوفر";
+"You have version %@. Installing the update restarts TouchStrip." = "لديك الإصدار \U2066%@\U2069. سيؤدي تثبيت التحديث إلى إعادة تشغيل TouchStrip.";
+"Install" = "تثبيت";
+"Later" = "لاحقًا";
+"OK" = "موافق";
+"TouchStrip is up to date" = "تطبيق TouchStrip محدّث";
+"Version %@ is the latest." = "الإصدار \U2066%@\U2069 هو الأحدث.";
+"Could not check for updates" = "تعذر التحقق من وجود تحديثات";
+"No release has been published yet." = "لم يُنشر أي إصدار بعد.";
+"GitHub answered with status %ld." = "استجاب GitHub برمز الحالة %ld.";
+"The answer from GitHub could not be read." = "تعذرت قراءة الرد من GitHub.";
+"The update could not be installed" = "تعذر تثبيت التحديث";
+"The installer is missing from the app." = "برنامج التثبيت غير موجود في التطبيق.";
+"The installer ended with status %ld." = "انتهى برنامج التثبيت برمز الحالة %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "لا يمكن استبدال هذه النسخة من TouchStrip في مكانها الحالي (\U2066%@\U2069). أعد تثبيت TouchStrip باستخدام برنامج التثبيت.";
+"The full log is in %@." = "السجل الكامل في \U2066%@\U2069.";
+
+/* The state of things. */
+"Controller: %@" = "وحدة التحكم: %@";
+"connected" = "متصلة";
+"not found" = "غير موجودة";
+"released (disabled)" = "غير مستخدمة (الإدخال باللمس متوقف)";
+"released (needs Accessibility)" = "غير مستخدمة (يلزم إذن تسهيلات الاستخدام)";
+"needs Input Monitoring" = "يلزم إذن مراقبة الإدخال";
+"cannot open (0x%08X)" = "تعذر الفتح (\U20660x%08X\U2069)";
+"Display: %ld x %ld" = "شاشة العرض: \U2066%ld x %ld\U2069";
+"Display: not found" = "شاشة العرض: غير موجودة";
+"Accessibility" = "تسهيلات الاستخدام";
+"Input Monitoring" = "مراقبة الإدخال";
+"%@: granted" = "%@: تم منح الإذن";
+"%@: missing" = "%@: لم يتم منح الإذن";
+"%@: missing, open System Settings…" = "%@: لم يتم منح الإذن، فتح إعدادات النظام…";
+"Granted it? Restart TouchStrip" = "هل منحت الإذن؟ إعادة تشغيل TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "هل منحت الإذن؟ أنهِ TouchStrip وشغّله من جديد";
+"TouchStrip could not restart itself." = "تعذر على TouchStrip إعادة تشغيل نفسه.";
+"Version: %@" = "الإصدار: \U2066%@\U2069";
+
+/* The test screen. */
+"Tap" = "اضغط";
+"Double tap" = "اضغط مرتين";
+"Hold, then lift" = "اضغط مطولًا ثم ارفع إصبعك";
+"Swipe" = "مرّر إصبعك";
+"Hold, then drag" = "اضغط مطولًا ثم اسحب";
+"Try each gesture" = "جرّب كل إيماءة";
+"All of them work" = "كلها تعمل";
+"Marks show where each click arrives." = "تبيّن العلامات موضع وصول كل نقرة.";
+"Close" = "إغلاق";
+"Click" = "نقر";
+"Double click" = "نقر مزدوج";
+"Right click" = "نقر بالزر الأيمن";
+"Drag" = "سحب";
+"Scroll" = "تمرير";
+"Scrolled  x %ld  y %ld" = "تم التمرير  \U2066x %ld  y %ld\U2069";
+"%@ at %ld, %ld" = "%@ عند \U2066%ld, %ld\U2069";
+", off target by %+.0f, %+.0f" = "، بعيدًا عن الهدف بمقدار \U2066%+.0f, %+.0f\U2069";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "اضغط على مركز علامة الزائد. اضغط على Esc للإلغاء.";
+"That tap was too far from the cross. Try again." = "كانت الضغطة بعيدة جدًا عن علامة الزائد. حاول مرة أخرى.";
+"Target %ld of %ld" = "الهدف %ld من %ld";
+"Calibration saved." = "تم حفظ المعايرة.";
+"The taps did not agree well enough. Start again with the first cross." = "لم تكن الضغطات متقاربة بما يكفي. ابدأ من جديد بعلامة الزائد الأولى.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "الاختبار الذاتي لتطبيق TouchStrip، يرجى عدم لمس الماوس";

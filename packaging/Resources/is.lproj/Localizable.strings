@@ -1,0 +1,92 @@
+/* Icelandic. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks
+   that every one of them is here with the same placeholders. macOS has no Icelandic, so the names
+   of the two permissions and of System Settings stay as macOS shows them, in English. */
+
+/* The menu. */
+"Brightness" = "Birtustig";
+"Enlarge Picture" = "Stækka myndina";
+"Enabled" = "Snertistjórnun";
+"Restore Cursor" = "Færa bendilinn til baka";
+"Hide Cursor While Touching" = "Fela bendilinn við snertingu";
+"Settings" = "Stillingar";
+"Diagnostics" = "Greining";
+"Quit TouchStrip" = "Hætta í TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Prófunarskjár";
+"Calibrate…" = "Kvarða…";
+"Reset Calibration" = "Endurstilla kvörðun";
+"Use as Display with Lid Closed" = "Nota sem skjá þegar lokið er lokað";
+"Launch at Login" = "Opna við innskráningu";
+"Launch at Login could not be changed" = "Ekki tókst að breyta „Opna við innskráningu“";
+"Language" = "Tungumál";
+"System Language" = "Tungumál kerfisins";
+"Update Automatically" = "Uppfæra sjálfkrafa";
+"Check for Updates…" = "Leita að uppfærslum…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ er í boði";
+"You have version %@. Installing the update restarts TouchStrip." = "Þú ert með útgáfu %@. TouchStrip endurræsist þegar uppfærslan er sett upp.";
+"Install" = "Setja upp";
+"Later" = "Seinna";
+"OK" = "Í lagi";
+"TouchStrip is up to date" = "TouchStrip er uppfært";
+"Version %@ is the latest." = "Útgáfa %@ er sú nýjasta.";
+"Could not check for updates" = "Ekki tókst að leita að uppfærslum";
+"No release has been published yet." = "Engin útgáfa hefur enn verið gefin út.";
+"GitHub answered with status %ld." = "GitHub svaraði með stöðukóða %ld.";
+"The answer from GitHub could not be read." = "Ekki tókst að lesa svarið frá GitHub.";
+"The update could not be installed" = "Ekki tókst að setja uppfærsluna upp";
+"The installer is missing from the app." = "Uppsetningarforritið vantar í appið.";
+"The installer ended with status %ld." = "Uppsetningarforritinu lauk með stöðukóða %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Ekki er hægt að skipta út þessu eintaki af TouchStrip á núverandi stað, í %@. Settu TouchStrip aftur upp með uppsetningarforritinu.";
+"The full log is in %@." = "Allur annállinn er í %@.";
+
+/* The state of things. */
+"Controller: %@" = "Stýrieining: %@";
+"connected" = "tengd";
+"not found" = "fannst ekki";
+"released (disabled)" = "losuð (slökkt á snertistjórnun)";
+"released (needs Accessibility)" = "losuð (vantar heimildina „Accessibility“)";
+"needs Input Monitoring" = "vantar heimildina „Input Monitoring“";
+"cannot open (0x%08X)" = "ekki hægt að opna (0x%08X)";
+"Display: %ld x %ld" = "Skjár: %ld x %ld";
+"Display: not found" = "Skjár: fannst ekki";
+"Accessibility" = "Accessibility";
+"Input Monitoring" = "Input Monitoring";
+"%@: granted" = "%@: heimild veitt";
+"%@: missing" = "%@: heimild vantar";
+"%@: missing, open System Settings…" = "%@: heimild vantar, opna „System Settings“…";
+"Granted it? Restart TouchStrip" = "Heimild veitt? Endurræsa TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Heimild veitt? Hættu í TouchStrip og ræstu það aftur";
+"TouchStrip could not restart itself." = "TouchStrip gat ekki endurræst sig.";
+"Version: %@" = "Útgáfa: %@";
+
+/* The test screen. */
+"Tap" = "Pikkaðu";
+"Double tap" = "Tvípikkaðu";
+"Hold, then lift" = "Haltu inni og slepptu";
+"Swipe" = "Strjúktu";
+"Hold, then drag" = "Haltu inni og dragðu";
+"Try each gesture" = "Prófaðu hverja bendingu";
+"All of them work" = "Allar bendingar virka";
+"Marks show where each click arrives." = "Merkin sýna hvar hver smellur lendir.";
+"Close" = "Loka";
+"Click" = "Smellur";
+"Double click" = "Tvísmellur";
+"Right click" = "Hægrismellur";
+"Drag" = "Dráttur";
+"Scroll" = "Skrun";
+"Scrolled  x %ld  y %ld" = "Skrunað  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ í punkti %ld, %ld";
+", off target by %+.0f, %+.0f" = ", frávik frá marki %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Pikkaðu á miðju krossins. Ýttu á Esc til að hætta við.";
+"That tap was too far from the cross. Try again." = "Pikkið var of langt frá krossinum. Reyndu aftur.";
+"Target %ld of %ld" = "Kross %ld af %ld";
+"Calibration saved." = "Kvörðun vistuð.";
+"The taps did not agree well enough. Start again with the first cross." = "Of mikið ósamræmi var á milli pikkanna. Byrjaðu aftur á fyrsta krossinum.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Sjálfsprófun TouchStrip, ekki snerta músina";

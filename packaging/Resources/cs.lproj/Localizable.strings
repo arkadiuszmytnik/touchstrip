@@ -1,0 +1,92 @@
+/* Czech. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Czech. */
+
+/* The menu. */
+"Brightness" = "Jas";
+"Enlarge Picture" = "Zvětšovat obraz";
+"Enabled" = "Ovládání dotykem";
+"Restore Cursor" = "Obnovovat polohu ukazatele";
+"Hide Cursor While Touching" = "Skrývat ukazatel při dotyku";
+"Settings" = "Nastavení";
+"Diagnostics" = "Diagnostika";
+"Quit TouchStrip" = "Ukončit TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Testovací obrazovka";
+"Calibrate…" = "Kalibrovat…";
+"Reset Calibration" = "Resetovat kalibraci";
+"Use as Display with Lid Closed" = "Používat jako monitor při zavřeném víku";
+"Launch at Login" = "Otevřít při přihlášení";
+"Launch at Login could not be changed" = "Nastavení „Otevřít při přihlášení“ se nepodařilo změnit";
+"Language" = "Jazyk";
+"System Language" = "Jazyk systému";
+"Update Automatically" = "Aktualizovat automaticky";
+"Check for Updates…" = "Vyhledat aktualizaci…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ je k dispozici";
+"You have version %@. Installing the update restarts TouchStrip." = "Máte verzi %@. Při instalaci aktualizace se TouchStrip restartuje.";
+"Install" = "Nainstalovat";
+"Later" = "Později";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip je aktuální";
+"Version %@ is the latest." = "Verze %@ je nejnovější.";
+"Could not check for updates" = "Aktualizace nelze vyhledat";
+"No release has been published yet." = "Zatím nebylo zveřejněno žádné vydání.";
+"GitHub answered with status %ld." = "GitHub odpověděl stavovým kódem %ld.";
+"The answer from GitHub could not be read." = "Odpověď z GitHubu se nepodařilo přečíst.";
+"The update could not be installed" = "Aktualizaci se nepodařilo nainstalovat";
+"The installer is missing from the app." = "V aplikaci chybí instalátor.";
+"The installer ended with status %ld." = "Instalátor skončil se stavovým kódem %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Tuto kopii aplikace TouchStrip nelze nahradit tam, kde je (%@). Nainstalujte TouchStrip znovu pomocí instalátoru.";
+"The full log is in %@." = "Úplný protokol: %@.";
+
+/* The state of things. */
+"Controller: %@" = "Řadič: %@";
+"connected" = "připojen";
+"not found" = "nenalezen";
+"released (disabled)" = "uvolněn (ovládání dotykem vypnuto)";
+"released (needs Accessibility)" = "uvolněn (chybí oprávnění „Zpřístupnění“)";
+"needs Input Monitoring" = "chybí oprávnění „Monitorování vstupu“";
+"cannot open (0x%08X)" = "nelze otevřít (0x%08X)";
+"Display: %ld x %ld" = "Monitor: %ld x %ld";
+"Display: not found" = "Monitor: nenalezen";
+"Accessibility" = "Zpřístupnění";
+"Input Monitoring" = "Monitorování vstupu";
+"%@: granted" = "%@: uděleno";
+"%@: missing" = "%@: neuděleno";
+"%@: missing, open System Settings…" = "%@: neuděleno, otevřít Nastavení systému…";
+"Granted it? Restart TouchStrip" = "Uděleno? Restartovat TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Uděleno? Ukončete TouchStrip a znovu ho spusťte";
+"TouchStrip could not restart itself." = "TouchStrip se nedokázal sám restartovat.";
+"Version: %@" = "Verze: %@";
+
+/* The test screen. */
+"Tap" = "Klepněte";
+"Double tap" = "Klepněte dvakrát";
+"Hold, then lift" = "Podržte a zvedněte prst";
+"Swipe" = "Přejeďte prstem";
+"Hold, then drag" = "Podržte a táhněte";
+"Try each gesture" = "Vyzkoušejte každé gesto";
+"All of them work" = "Všechna fungují";
+"Marks show where each click arrives." = "Značky ukazují, kam dorazí každé kliknutí.";
+"Close" = "Zavřít";
+"Click" = "Kliknutí";
+"Double click" = "Dvojí kliknutí";
+"Right click" = "Kliknutí pravým tlačítkem";
+"Drag" = "Tažení";
+"Scroll" = "Posouvání";
+"Scrolled  x %ld  y %ld" = "Posunuto  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ na pozici %ld, %ld";
+", off target by %+.0f, %+.0f" = ", mimo cíl o %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Klepněte na střed křížku. Kalibraci zrušíte klávesou Esc.";
+"That tap was too far from the cross. Try again." = "Toto klepnutí bylo od křížku příliš daleko. Zkuste to znovu.";
+"Target %ld of %ld" = "Cíl %ld z %ld";
+"Calibration saved." = "Kalibrace uložena.";
+"The taps did not agree well enough. Start again with the first cross." = "Klepnutí se příliš lišila. Začněte znovu od prvního křížku.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Autotest TouchStrip, nedotýkejte se prosím myši";

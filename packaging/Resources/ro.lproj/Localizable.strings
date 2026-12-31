@@ -1,0 +1,92 @@
+/* Romanian. The keys are the English texts of Sources/TouchStrip/Text.swift, and a test checks that
+   every one of them is here with the same placeholders. The names of the two permissions are the
+   ones macOS itself uses in Romanian. */
+
+/* The menu. */
+"Brightness" = "Luminozitate";
+"Enlarge Picture" = "Măriți imaginea";
+"Enabled" = "Control tactil";
+"Restore Cursor" = "Restaurați poziția cursorului";
+"Hide Cursor While Touching" = "Ascundeți cursorul la atingere";
+"Settings" = "Configurări";
+"Diagnostics" = "Diagnoză";
+"Quit TouchStrip" = "Închideți TouchStrip";
+
+/* Under Settings. */
+"Test Screen" = "Ecran de test";
+"Calibrate…" = "Calibrare…";
+"Reset Calibration" = "Resetați calibrarea";
+"Use as Display with Lid Closed" = "Utilizați ca afișaj cu capacul închis";
+"Launch at Login" = "Deschideți la login";
+"Launch at Login could not be changed" = "Opțiunea „Deschideți la login” nu a putut fi modificată";
+"Language" = "Limbă";
+"System Language" = "Limba sistemului";
+"Update Automatically" = "Actualizați automat";
+"Check for Updates…" = "Căutați actualizări…";
+
+/* Updates. */
+"TouchStrip %@ is available" = "TouchStrip %@ este disponibil";
+"You have version %@. Installing the update restarts TouchStrip." = "Aveți versiunea %@. Instalarea actualizării repornește TouchStrip.";
+"Install" = "Instalați";
+"Later" = "Mai târziu";
+"OK" = "OK";
+"TouchStrip is up to date" = "TouchStrip este actualizat la zi";
+"Version %@ is the latest." = "Versiunea %@ este cea mai recentă.";
+"Could not check for updates" = "Nu au putut fi căutate actualizări";
+"No release has been published yet." = "Nu a fost publicată încă nicio versiune.";
+"GitHub answered with status %ld." = "GitHub a răspuns cu starea %ld.";
+"The answer from GitHub could not be read." = "Răspunsul de la GitHub nu a putut fi citit.";
+"The update could not be installed" = "Actualizarea nu a putut fi instalată";
+"The installer is missing from the app." = "Programul de instalare lipsește din aplicație.";
+"The installer ended with status %ld." = "Programul de instalare s-a încheiat cu starea %ld.";
+"This copy of TouchStrip cannot be replaced where it is, in %@. Install TouchStrip again with the installer." = "Această copie a aplicației TouchStrip nu poate fi înlocuită acolo unde se află, în %@. Instalați din nou TouchStrip cu programul de instalare.";
+"The full log is in %@." = "Jurnalul complet se află în %@.";
+
+/* The state of things. */
+"Controller: %@" = "Controler: %@";
+"connected" = "conectat";
+"not found" = "negăsit";
+"released (disabled)" = "eliberat (control tactil dezactivat)";
+"released (needs Accessibility)" = "eliberat (necesită „Accesibilitate”)";
+"needs Input Monitoring" = "necesită „Monitorizare intrare”";
+"cannot open (0x%08X)" = "nu se poate deschide (0x%08X)";
+"Display: %ld x %ld" = "Afișaj: %ld x %ld";
+"Display: not found" = "Afișaj: negăsit";
+"Accessibility" = "Accesibilitate";
+"Input Monitoring" = "Monitorizare intrare";
+"%@: granted" = "%@: acces acordat";
+"%@: missing" = "%@: fără acces";
+"%@: missing, open System Settings…" = "%@: fără acces, deschideți Configurări sistem…";
+"Granted it? Restart TouchStrip" = "Ați acordat accesul? Reporniți TouchStrip";
+"Granted it? Quit TouchStrip and start it again" = "Ați acordat accesul? Închideți TouchStrip și deschideți-l din nou";
+"TouchStrip could not restart itself." = "TouchStrip nu s-a putut reporni singur.";
+"Version: %@" = "Versiune: %@";
+
+/* The test screen. */
+"Tap" = "Atingeți";
+"Double tap" = "Atingeți de două ori";
+"Hold, then lift" = "Țineți apăsat, apoi ridicați degetul";
+"Swipe" = "Glisați";
+"Hold, then drag" = "Țineți apăsat, apoi trageți";
+"Try each gesture" = "Încercați fiecare gest";
+"All of them work" = "Toate funcționează";
+"Marks show where each click arrives." = "Marcajele arată unde ajunge fiecare clic.";
+"Close" = "Închideți";
+"Click" = "Clic";
+"Double click" = "Dublu clic";
+"Right click" = "Clic dreapta";
+"Drag" = "Tragere";
+"Scroll" = "Derulare";
+"Scrolled  x %ld  y %ld" = "Derulat  x %ld  y %ld";
+"%@ at %ld, %ld" = "%@ la %ld, %ld";
+", off target by %+.0f, %+.0f" = ", abatere față de țintă: %+.0f, %+.0f";
+
+/* Calibration. */
+"Tap the centre of the cross. Press Escape to cancel." = "Atingeți centrul crucii. Apăsați Esc pentru a anula.";
+"That tap was too far from the cross. Try again." = "Atingerea a fost prea departe de cruce. Reîncercați.";
+"Target %ld of %ld" = "Ținta %ld din %ld";
+"Calibration saved." = "Calibrarea a fost salvată.";
+"The taps did not agree well enough. Start again with the first cross." = "Atingerile au diferit prea mult între ele. Reluați de la prima cruce.";
+
+/* The window of selftest. */
+"TouchStrip self test, please do not touch the mouse" = "Autotestare TouchStrip, nu atingeți mausul";
